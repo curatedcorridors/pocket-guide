@@ -1,0 +1,1471 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#3A1F19">
+<title>Your Pocket Guide · The Regal Corridor</title>
+<link rel="icon" href="images/logo-gold.png">
+<link rel="apple-touch-icon" href="images/logo-gold.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&amp;family=Questrial&amp;display=swap">
+<style>
+body{margin:0;background:#E9E1D3}
+a{color:#7A3B24}a:hover{color:#3A1F19}
+.pg{--cocoa:#3A1F19;--cocoa2:#7A3B24;--sand:#F4EFE5;--sand2:#EDE4D6;--card:#FBF8F2;--line:#DDD0BC;--ink:#3A2A24;--muted:#6E5F55;--rust:#8B3A22;--gold:#B08D57;--gold-ink:#7A5D2A;--gold-light:#E1CEAC;--cream:#F8F1E6;
+--delhi:#5E6C54;--agra:#80633A;--jaipur:#A2524A;--tijara:#4A6FA5;
+--serif:'Cormorant Garamond',Georgia,'Times New Roman',serif;--sans:'Questrial',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+font-family:var(--sans);font-size:17px;line-height:1.7;color:var(--ink);min-height:100vh;display:flex;justify-content:center;-webkit-text-size-adjust:100%}
+.pg *{box-sizing:border-box}
+.shell{width:100%;max-width:480px;min-height:100vh;display:flex;flex-direction:column;background:var(--sand);position:relative;overflow-x:clip}
+@media (min-width:560px){.shell{box-shadow:0 0 0 1px var(--line)}}
+.pg h1,.pg h2,.pg h3{font-family:var(--serif);font-weight:500;color:var(--rust);margin:0;line-height:1.15;letter-spacing:0}
+.pg .it{font-style:italic}
+.pg p{margin:0}
+.pg :where(button){font-family:inherit;font-size:inherit;color:inherit;cursor:pointer}
+.pg button svg,.pg a svg,.pg button img,.pg a img{pointer-events:none}
+.pg :focus-visible{outline:2px solid var(--cocoa2);outline-offset:3px}
+.lbl{font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-ink);line-height:1.5}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.i{pointer-events:none;width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.35;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.hair{border:0;border-top:1px solid var(--line);margin:0}
+
+/* editor preview banner */
+.preview-bar{background:#1F3A5F;color:#fff;font-size:14px;line-height:1.45;padding:10px 16px;text-align:center}
+
+/* announcement, Prior-style strip */
+.ann{background:var(--cocoa);color:var(--cream)}
+.ann-bar{width:100%;min-height:52px;border:0;background:transparent;display:flex;align-items:center;gap:12px;padding:8px 16px;text-align:left;color:var(--cream)}
+.ann-dot{width:7px;height:7px;border-radius:50%;background:var(--gold-light);flex:none}
+.ann-k{font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-light);flex:none}
+.ann-t{flex:1;min-width:0;font-family:var(--serif);font-style:italic;font-size:19px;line-height:1.25}
+.ann-chev{transition:transform .2s;color:var(--gold-light)}
+.ann-open .ann-chev{transform:rotate(180deg)}
+.ann-list{padding:2px 16px 18px;display:flex;flex-direction:column;gap:10px}
+.ann-item{background:var(--sand);color:var(--ink);padding:16px}
+.ann-item h3{font-size:24px;margin:4px 0 6px}
+.ann-item p{font-size:16px}
+
+/* header: Prior-like, logo centred */
+.top{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:10px 12px;background:var(--sand);border-bottom:1px solid var(--line)}
+.tbtn{min-width:56px;min-height:52px;border:0;background:transparent;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--cocoa2);padding:2px 6px}
+.tbtn-l{justify-self:start}
+.tbtn-r{justify-self:end}
+.logo-btn{border:0;background:none;padding:0;line-height:0}
+.logo{height:62px;width:auto}
+
+/* buttons, Prior-style */
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:56px;padding:10px 18px;border:1px solid var(--cocoa2);border-radius:0;font-size:14.5px;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;text-align:center;line-height:1.3}
+.pg .b-main{background:var(--cocoa2);color:var(--cream)}
+.pg .b-main:hover{background:var(--cocoa);color:var(--cream)}
+.pg .b-line{background:transparent;color:var(--cocoa2)}
+.pg .b-gold{background:var(--gold);border-color:var(--gold);color:var(--cocoa)}
+.pg .b-quiet{min-height:48px;font-size:13px;border-color:var(--line);color:var(--cocoa2);background:transparent}
+.pg .b-off{background:var(--sand2);color:var(--muted);border:1px dashed var(--line);cursor:default}
+.stack{display:flex;flex-direction:column;gap:12px}
+
+/* layout */
+.main{flex:1;padding-bottom:40px}
+.pad{padding:0 18px}
+.head{padding:30px 18px 22px;text-align:center}
+.head h1{font-size:40px;font-style:italic;margin-top:8px}
+.pg .lede{margin:12px auto 0;color:var(--muted);max-width:34ch}
+.sec{margin:30px 18px 0}
+.note{font-size:15px;color:var(--muted);line-height:1.6}
+.soon{display:inline-flex;align-items:center;gap:6px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-ink);border-top:1px solid var(--gold);border-bottom:1px solid var(--gold);padding:3px 0;align-self:flex-start;line-height:1.5}
+
+/* home hero: guide cover */
+.hero{position:relative;background:var(--cocoa);color:var(--cream)}
+.hero-img{display:block;width:100%;height:360px;object-fit:cover;object-position:50% 50%}
+.hero-fade{position:absolute;left:0;right:0;top:258px;height:104px;background:linear-gradient(rgba(58,31,25,0),var(--cocoa));pointer-events:none}
+.hero-body{position:relative;padding:0 22px 30px;margin-top:-62px;text-align:center}
+.hero .lbl{color:var(--gold-light)}
+.hero h1{color:var(--cream);font-size:50px;line-height:1.08;margin-top:14px}
+.pg .hero-sub{margin-top:20px;font-size:14px;letter-spacing:.24em;text-transform:uppercase;color:var(--cream)}
+.hero-rule{width:46px;border-top:1px solid var(--gold);margin:30px auto 26px}
+.count{display:flex;justify-content:center;align-items:baseline;gap:12px}
+.count-num{font-family:var(--serif);font-size:56px;line-height:1;color:var(--gold-light)}
+.count{margin-bottom:6px}
+.count-txt{text-align:left;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--cream);line-height:1.6}
+.pg .route{margin-top:26px;font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-light);line-height:1.8}
+
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));background:var(--card);border-bottom:1px solid var(--line)}
+.facts div{padding:16px 16px 16px 18px;display:flex;gap:12px;align-items:flex-start;border-bottom:1px solid var(--line)}
+.facts div:nth-child(odd){border-right:1px solid var(--line)}
+.facts div:nth-child(n+3){border-bottom:0}
+.facts .i{color:var(--gold);margin-top:3px}
+.facts dt{font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-ink);line-height:1.5}
+.facts dd{margin:2px 0 0;font-family:var(--serif);font-size:21px;color:var(--cocoa);line-height:1.25}
+
+.today{margin:26px 18px 0;background:var(--card);border-top:2px solid var(--c, var(--gold))}
+.today-head{display:flex;justify-content:space-between;gap:10px;padding:12px 16px 0}
+.today-body{padding:8px 16px 18px;display:flex;flex-direction:column;gap:12px}
+.today-body h2{font-size:32px;font-style:italic}
+
+.note-card{margin:34px 18px 0;padding:8px 6px 0;text-align:center}
+.note-card .body{font-family:var(--serif);font-size:22px;line-height:1.6;color:var(--cocoa);margin-top:14px}
+.note-card .sign{font-family:var(--serif);font-style:italic;font-size:22px;color:var(--rust);margin-top:14px}
+.note-rule{width:1px;height:38px;background:var(--gold);margin:18px auto 0}
+
+.prep{margin:30px 18px 0;padding:22px 18px;background:var(--card)}
+.prep-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.prep-head h2{font-size:30px;font-style:italic}
+.prep-n{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-ink);white-space:nowrap}
+.bar{height:2px;background:var(--line);margin:16px 0 14px;position:relative}
+.bar i{position:absolute;left:0;top:-1px;height:4px;background:var(--cocoa2);display:block}
+.ticks{list-style:none;margin:0 0 20px;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 14px}
+.ticks li{display:flex;align-items:center;gap:9px;font-size:15.5px;color:var(--muted);line-height:1.4}
+.tick{width:20px;height:20px;border:1px solid var(--line);border-radius:50%;flex:none;display:flex;align-items:center;justify-content:center}
+.tick svg{width:12px;height:12px;stroke-width:2;opacity:0}
+.ticks li.done{color:var(--cocoa)}
+.ticks li.done .tick{background:var(--cocoa2);border-color:var(--cocoa2);color:var(--cream)}
+.ticks li.done .tick svg{opacity:1}
+
+/* folders: guide palette */
+.folders{padding:4px 14px 0}
+.folder{display:block;position:relative;margin-top:-14px;text-decoration:none;color:var(--fi)}
+.folder:first-child{margin-top:0}
+.ftabrow{display:flex;align-items:flex-end;margin-left:var(--off)}
+.ftabrow svg{width:14px;height:14px;flex:none;display:block;fill:var(--fc)}
+.ftab{min-height:32px;display:flex;align-items:center;gap:6px;padding:0 14px;background:var(--fc);color:var(--fi);border-radius:10px 10px 0 0;font-size:12px;letter-spacing:.18em;text-transform:uppercase}
+.fbody{position:relative;background:var(--fc);border-radius:6px;padding:12px 16px 26px;display:flex;flex-direction:column;gap:3px;box-shadow:0 -6px 14px rgba(58,31,25,.08)}
+.fname{font-family:var(--serif);font-style:italic;font-size:25px;line-height:1.15}
+.fdesc{font-size:14.5px;line-height:1.5;opacity:.95}
+.ffoot{margin-top:8px;display:flex;align-items:center;gap:10px}
+.fgo{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 14px;border:1px solid currentColor;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase}
+.fstate{font-size:12px;letter-spacing:.18em;text-transform:uppercase;border-top:1px solid currentColor;border-bottom:1px solid currentColor;padding:3px 0;opacity:.9}
+.folder.is-active .fgo{background:var(--fi);color:var(--fc)}
+.folder-last .fbody{padding-bottom:14px}
+.ftab .i{width:13px;height:13px;stroke-width:1.6}
+.f1{--fc:#7A3B24;--fi:#F8F1E6;--off:4%}
+.f2{--fc:#E3B3A8;--fi:#3A1F19;--off:40%}
+.f3{--fc:#E6DACA;--fi:#3A1F19;--off:14%}
+.f4{--fc:#5E6C54;--fi:#F8F1E6;--off:48%}
+.f5{--fc:#4A6FA5;--fi:#F8F1E6;--off:22%}
+.f6{--fc:#63638A;--fi:#F8F1E6;--off:54%}
+
+.sheet{margin:34px 18px 0}
+.sheet-head{text-align:center;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.sheet-head h2{font-size:40px;font-style:italic;margin-top:8px}
+.pg .sheet-intro{margin:14px auto 0;color:var(--muted);max-width:34ch;line-height:1.65}
+.jump{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:16px 0 4px}
+.jump a{min-height:44px;display:inline-flex;align-items:center;padding:0 14px;border:1px solid var(--line);font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--cocoa2);background:var(--card)}
+.block{padding:26px 0;border-top:1px solid var(--line)}
+.block:first-of-type{border-top:0}
+.block h3{font-size:30px;font-style:italic;margin-bottom:8px}
+
+.checks{display:flex;flex-direction:column;gap:8px;margin:14px 0}
+.check{display:flex;align-items:center;gap:14px;min-height:62px;padding:10px 14px;background:var(--card);border:1px solid var(--line);cursor:pointer}
+.check input{width:24px;height:24px;accent-color:var(--cocoa2);flex:none;margin:0}
+.check-tx{display:flex;flex-direction:column;gap:2px;line-height:1.45}
+.check-l{font-size:17.5px;color:var(--cocoa)}
+.check-h{font-size:14.5px;color:var(--muted)}
+.check.is-done{border-color:var(--gold)}
+.pack-cat{margin-top:22px}
+.pack-cat h4{font-family:var(--serif);font-style:italic;font-weight:500;font-size:24px;color:var(--rust);margin:0}
+
+.mod{background:var(--card);border:1px solid var(--line);margin-bottom:10px}
+.mod summary{list-style:none;display:flex;align-items:center;gap:14px;min-height:64px;padding:12px 16px;cursor:pointer;font-size:17.5px;line-height:1.45;color:var(--cocoa)}
+.mod summary::-webkit-details-marker{display:none}
+.plus{margin-left:auto;flex:none;color:var(--gold);transition:transform .2s}
+.mod[open] .plus{transform:rotate(45deg)}
+.mod[open] summary{border-bottom:1px solid var(--line)}
+.mod-body{padding:16px 16px 20px;display:flex;flex-direction:column;gap:14px;font-size:16.5px;line-height:1.7}
+.mod-body ul{margin:0;padding-left:20px}
+.mod-body li{margin-bottom:10px}
+.mod-note{font-size:15px;color:var(--muted);border-left:1px solid var(--gold);padding-left:12px}
+.ext{display:inline-flex;align-items:center;gap:6px;min-height:44px;color:var(--cocoa2)}
+.mod-soon summary{color:var(--muted)}
+
+.timeline{list-style:none;margin:8px 0 0;padding:0;position:relative}
+.timeline::before{content:'';position:absolute;left:6px;top:10px;bottom:10px;border-left:1px solid var(--gold)}
+.timeline li{position:relative;padding:0 0 22px 30px}
+.timeline .pin{position:absolute;left:0;top:8px;width:13px;height:13px;border-radius:50%;background:var(--sand);border:1px solid var(--gold)}
+.timeline .what{font-family:var(--serif);font-size:21px;line-height:1.35;color:var(--cocoa);margin:2px 0}
+.timeline .why{font-size:15px;color:var(--muted)}
+
+.steps .mod-wrap{position:relative;padding-left:40px;margin-bottom:26px}
+.steps .mod-wrap:last-child{margin-bottom:0}
+.steps .mod-wrap:not(:last-child)::after{content:'';position:absolute;left:13px;top:29px;bottom:-26px;border-left:1px solid var(--gold)}
+.steps .mod{margin-bottom:0}
+.step-h{font-family:var(--serif);font-style:italic;font-size:25px;line-height:1.2;color:var(--rust);margin:0 0 10px}
+.soonbox{display:flex;align-items:center;min-height:58px;padding:12px 16px;background:var(--sand2);border:1px solid var(--line);font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-ink)}
+.folder-foot{margin-top:18px;padding:14px 16px;background:var(--card);border-left:2px solid var(--gold);font-size:15.5px;line-height:1.65;color:var(--muted)}
+.step-no{position:absolute;left:0;top:2px;width:27px;height:27px;border-radius:50%;background:var(--sand);border:1px solid var(--gold);display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:15px;color:var(--cocoa2);line-height:1}
+.mod-tx{display:flex;flex-direction:column;gap:1px}
+.mod-when{font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-ink);line-height:1.5}
+.note-card .greet{font-family:var(--serif);font-style:italic;font-size:30px;line-height:1.25;color:var(--rust);margin-top:12px}
+.note-card .body{font-family:var(--sans)!important;font-size:17px!important;line-height:1.75!important;color:var(--ink)!important;margin-top:12px!important}
+.unlock{text-align:center;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-ink);margin-top:-4px}
+.reading{display:flex;flex-direction:column;gap:2px;padding:12px 0;border-top:1px solid var(--line)}
+.reading:first-child{border-top:0}
+.reading-t{font-family:var(--serif);font-style:italic;font-size:22px;color:var(--rust)}
+
+/* itinerary */
+.month{display:flex;justify-content:space-between;align-items:baseline;padding:0 18px 10px}
+.dates{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;padding:0 18px}
+.dtab{position:relative;min-height:70px;padding:6px 0 12px;border:1px solid var(--line);background:var(--card);display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.15;color:var(--cocoa)}
+.dtab::after{content:'';position:absolute;left:12px;right:12px;bottom:6px;height:2px;background:var(--c)}
+.d-dow{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.d-num{font-family:var(--serif);font-size:27px;font-weight:600}
+.pg .dtab.is-sel{background:var(--cocoa2);border-color:var(--cocoa2);color:var(--cream)}
+.dtab.is-sel .d-dow{color:var(--gold-light)}
+.dtab.is-sel::after{background:var(--gold-light)}
+.dtab.is-today{box-shadow:0 0 0 2px var(--sand),0 0 0 3px var(--gold)}
+.dtab.is-past .d-num{opacity:.55}
+.legend{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 16px;padding:14px 18px 0;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:7px}
+.legend i{width:16px;height:2px;background:var(--c);display:inline-block}
+.c-delhi{--c:var(--delhi)}.c-agra{--c:var(--agra)}.c-jaipur{--c:var(--jaipur)}.c-tijara{--c:var(--tijara)}
+
+.city{position:relative;margin:24px 0 0;line-height:0;background:var(--c)}
+.city img{width:100%;height:220px;object-fit:cover;display:block}
+.city-over{position:relative;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:30px 18px 28px;text-align:center;line-height:1.4}
+.city-k{font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-light)}
+.city-n{font-family:var(--serif);font-size:44px;line-height:1.05;color:var(--cream);margin:2px 0}
+.city-e{font-size:13px;letter-spacing:.06em;color:var(--cream);opacity:.9}
+
+.day{margin:0 18px;padding-top:22px}
+.day-meta{display:flex;justify-content:space-between;gap:10px}
+.day h2{font-size:36px;font-style:italic;margin:10px 0 8px}
+.day-focus{color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0 0;padding:0;list-style:none}
+.tag{font-size:12px;letter-spacing:.14em;text-transform:uppercase;padding:4px 10px;border:1px solid var(--line);color:var(--muted);line-height:1.4;background:var(--card)}
+.tag-pace{border-color:var(--cocoa2);color:var(--cocoa2)}
+.tag-festive{border-color:var(--jaipur);color:var(--jaipur)}
+.glance{margin:20px 0 0;background:var(--card);border:1px solid var(--line)}
+.glance div{display:flex;gap:14px;align-items:flex-start;padding:14px 16px;border-top:1px solid var(--line)}
+.glance div:first-child{border-top:0}
+.glance .i{color:var(--gold);margin-top:2px}
+.glance dt{font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-ink);line-height:1.5}
+.glance dd{margin:2px 0 0;font-size:16.5px;line-height:1.5;color:var(--cocoa)}
+
+.sense{margin-top:22px;background:var(--card);border:1px solid var(--line);padding:18px 16px 20px}
+.sense-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.sense-scale{font-size:12.5px;color:var(--muted)}
+.sense-row{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:6px 10px;margin-top:16px}
+.sense-row .i{color:var(--gold);width:20px;height:20px}
+.sense-name{font-size:16px;color:var(--cocoa)}
+.sense-val{font-size:13.5px;color:var(--gold-ink)}
+.sense-bar{grid-column:1 / -1;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}
+.sense-bar i{height:5px;background:var(--sand2);display:block;border-radius:3px}
+.sense-bar i.on{background:var(--delhi)}
+.sense-bar.is-high i.on{background:var(--jaipur)}
+.sense-note{margin-top:16px;font-size:15.5px;line-height:1.65;color:var(--muted)}
+.overwhelm{display:flex;gap:10px;align-items:flex-start;margin-top:14px;padding:12px 14px;background:#F6E7E2;color:#6E2F27;font-size:15.5px;line-height:1.55}
+.overwhelm .i{width:20px;height:20px;margin-top:2px}
+
+.locked{display:flex;gap:12px;align-items:center;margin-top:18px;padding:14px 16px;background:var(--sand2);font-size:15.5px;color:var(--muted);line-height:1.5}
+.locked .i{color:var(--gold)}
+.todaybox{margin-top:18px;border:1px solid var(--gold);background:var(--card)}
+.todaybox h3{font-size:26px;font-style:italic;padding:14px 16px 0}
+.ops{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:12px 16px 16px;margin:0}
+.ops div{display:flex;flex-direction:column}
+.ops .wide{grid-column:1 / -1}
+.ops dt{font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-ink);line-height:1.5}
+.ops dd{margin:3px 0 0;font-size:16px;line-height:1.5}
+
+.stops-h{font-size:30px;font-style:italic;margin:30px 0 12px}
+.stops{list-style:none;margin:0;padding:0}
+.stop{background:var(--card);border:1px solid var(--line);margin-bottom:10px}
+.stop summary{list-style:none;display:flex;align-items:center;gap:14px;padding:10px 14px 10px 10px;cursor:pointer;min-height:84px}
+.stop summary::-webkit-details-marker{display:none}
+.stop-img{width:72px;height:72px;border-radius:10px;object-fit:cover;flex:none;display:block}
+.stop-no{width:72px;height:72px;border-radius:10px;flex:none;display:flex;align-items:center;justify-content:center;background:var(--sand2);font-family:var(--serif);font-size:24px;color:var(--c)}
+.stop-tx{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}
+.stop-t{font-family:var(--serif);font-size:21px;line-height:1.25;color:var(--cocoa)}
+.mood{display:inline-flex;align-items:center;gap:5px;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;line-height:1.4}
+.mood .i{width:14px;height:14px;stroke-width:1.6}
+.mood-calm{color:var(--delhi)}
+.mood-intense{color:var(--jaipur)}
+.stop[open] summary{border-bottom:1px solid var(--line)}
+.stop[open] .plus{transform:rotate(45deg)}
+.stop-body{padding:14px 14px 18px;display:flex;flex-direction:column;gap:14px;font-size:16.5px;line-height:1.7}
+.stop-photo{width:100%;aspect-ratio:1 / 1;max-height:340px;object-fit:cover;border-radius:12px;display:block}
+.dnav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:22px 18px 0}
+
+/* on-trip */
+.lockpanel{margin:0 18px;padding:34px 22px 28px;background:var(--card);text-align:center;display:flex;flex-direction:column;align-items:center;gap:12px}
+.lockpanel .i{width:30px;height:30px;color:var(--gold)}
+.lockpanel .big{font-family:var(--serif);font-style:italic;font-size:32px;color:var(--rust);line-height:1.2}
+.subtabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:0 18px;border:1px solid var(--line);background:var(--card)}
+.subtab{min-height:52px;border:0;border-right:1px solid var(--line);background:transparent;font-size:12px;letter-spacing:.14em;text-transform:uppercase;padding:4px 2px;color:var(--cocoa2)}
+.subtab:last-child{border-right:0}
+.pg .subtab.is-sel{background:var(--cocoa2);color:var(--cream)}
+.hotel{margin:18px 18px 0;padding-top:18px;border-top:2px solid var(--c)}
+.hotel-d{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--c)}
+.hotel h3{font-size:30px;font-style:italic;margin:4px 0 6px}
+.now-badge{display:inline-block;background:var(--cocoa2);color:var(--cream);font-size:12px;letter-spacing:.14em;text-transform:uppercase;padding:4px 10px;margin-top:10px}
+.hotel .mod{margin-top:14px}
+.card{margin:16px 18px 0;padding:20px 16px;background:var(--card);border:1px solid var(--line)}
+.card h3{font-size:28px;font-style:italic;margin-bottom:8px}
+.plain{margin:6px 0 0;padding-left:20px}
+.plain li{margin-bottom:10px}
+.contact{display:flex;flex-direction:column;gap:4px;padding:14px 0;border-top:1px solid var(--line)}
+.contact:first-of-type{border-top:0;padding-top:2px}
+.contact-n{font-family:var(--serif);font-size:24px;color:var(--rust)}
+.emergency{margin:16px 18px 0;background:var(--cocoa);color:var(--cream);padding:20px 18px;text-align:center}
+.emergency .lbl{color:var(--gold-light)}
+.emergency .num{font-family:var(--serif);font-size:60px;line-height:1;color:var(--gold-light);margin:6px 0}
+
+/* post-trip */
+.post{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:0 18px}
+.post-item{min-height:136px;padding:16px;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;justify-content:space-between;gap:12px;text-decoration:none;color:var(--ink)}
+.post-item .t{font-family:var(--serif);font-style:italic;font-size:23px;line-height:1.2;color:var(--rust)}
+
+/* nav */
+.nav{position:sticky;bottom:0;z-index:20;background:var(--sand);border-top:1px solid var(--line);display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);padding:6px 6px calc(6px + env(safe-area-inset-bottom))}
+.nbtn{position:relative;min-height:60px;border:0;background:transparent;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:4px 2px}
+.nbtn .i{width:23px;height:23px}
+.pg .nbtn.is-on{color:var(--cocoa2)}
+.nbtn.is-on::before{content:'';position:absolute;top:-7px;left:28%;right:28%;height:2px;background:var(--cocoa2)}
+.nlock{position:absolute;top:4px;right:calc(50% - 24px);width:13px!important;height:13px!important}
+
+.footer{padding:34px 16px 10px;text-align:center;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-ink)}
+.credits{margin:0 18px;text-align:left}
+.credits summary{list-style:none;cursor:pointer;min-height:44px;display:flex;align-items:center;justify-content:center;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.credits summary::-webkit-details-marker{display:none}
+.credits ul{list-style:none;margin:0;padding:0 0 12px;font-size:12.5px;line-height:1.55;color:var(--muted)}
+.credits li{padding:5px 0;border-top:1px solid var(--line)}
+
+/* overlays */
+.backdrop{position:fixed;inset:0;z-index:60;background:rgba(58,31,25,.55);display:flex;align-items:flex-end;justify-content:center}
+.dlg{width:100%;max-width:480px;max-height:92vh;overflow:auto;background:var(--sand);padding:22px 18px calc(22px + env(safe-area-inset-bottom))}
+.dlg-search{min-height:70vh}
+.dlg-head{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:16px}
+.dlg-head h2{font-size:36px;font-style:italic;margin-top:4px}
+.close{min-width:48px;min-height:48px;border:1px solid var(--line);background:var(--card);display:flex;align-items:center;justify-content:center;color:var(--cocoa2)}
+.hopt{display:flex;align-items:center;gap:14px;min-height:74px;padding:12px 14px;border:1px solid var(--line);background:var(--card);text-decoration:none;color:var(--ink);margin-bottom:10px;width:100%;text-align:left}
+.hopt .hi{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex:none;border:1px solid var(--gold);color:var(--cocoa2)}
+.hopt .ht{font-family:var(--serif);font-size:22px;display:block;color:var(--rust);line-height:1.25}
+.hopt .hs{font-size:14.5px;color:var(--muted);display:block;line-height:1.45;margin-top:2px}
+.hopt.is-off{border-style:dashed;cursor:default}
+.hopt.is-off .ht{color:var(--muted)}
+.privacy{font-size:14.5px;color:var(--muted);padding:12px 14px;background:var(--card);margin-top:6px;line-height:1.55}
+.sfield{display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--cocoa2);padding:0 4px;min-height:58px;color:var(--cocoa2)}
+.sfield input{flex:1;border:0;outline:0;background:transparent;font-family:var(--sans);font-size:19px;min-width:0;color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.chip{min-height:44px;padding:0 14px;border:1px solid var(--line);background:var(--card);color:var(--cocoa2);font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+.result{display:flex;flex-direction:column;gap:2px;width:100%;text-align:left;padding:12px 14px;border:1px solid var(--line);background:var(--card);margin-bottom:8px;min-height:60px}
+.result-w{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-ink)}
+.result-t{font-family:var(--serif);font-size:20px;color:var(--rust);line-height:1.3}
+
+/* kolam opening: every load */
+.intro{position:fixed;inset:0;z-index:100;background:var(--cocoa);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;animation:introOut .55s ease 3.45s forwards}
+.intro-mark{position:relative;width:min(66vw,260px);aspect-ratio:640 / 602}
+.intro-logo{position:absolute;left:0;top:0;width:100%;height:100%;display:block;opacity:0;animation:fadeIn .5s ease 2.6s forwards}
+.intro-kolam{position:absolute;left:9.14%;top:-1.66%;width:81.25%;height:auto;overflow:visible;animation:fadeOut .45s ease 2.9s forwards}
+.k-dot{fill:#A88752;opacity:0;animation:fadeIn .2s ease forwards}
+.k-gold{fill:#E1CEAC}
+.k-line{fill:none;stroke:#A88752;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation:draw .8s ease-in-out forwards}
+.intro-line{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold-light);opacity:0;animation:fadeIn .5s ease 2.8s forwards}
+.intro-skip{position:absolute;top:calc(14px + env(safe-area-inset-top));right:14px;min-height:48px;padding:0 18px;border:1px solid rgba(225,206,172,.5);background:transparent;color:var(--gold-light);font-size:12.5px;letter-spacing:.16em;text-transform:uppercase}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes fadeIn{to{opacity:1}}
+@keyframes fadeOut{to{opacity:0}}
+@keyframes introOut{to{opacity:0;visibility:hidden}}
+@media (prefers-reduced-motion:reduce){.intro{display:none}.pg *{animation:none!important;transition:none!important}}
+@media (max-width:370px){.hero h1{font-size:42px}.head h1{font-size:34px}.logo{height:54px}.day h2{font-size:31px}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<template id="guide-template">
+<div class="pg">
+<div class="shell">
+
+<sc-if value="{{ previewOn }}" hint-placeholder-val="{{ false }}"><div class="preview-bar" role="status">Editor preview: all locked sections are visible. Turn off “editorPreview” before sharing.</div></sc-if>
+
+<!-- ===== Announcements ===== -->
+<sc-if value="{{ hasAnnouncements }}" hint-placeholder-val="{{ true }}">
+<div class="ann {{ annCls }}">
+<button class="ann-bar" type="button" onClick="{{ toggleAnn }}" aria-expanded="{{ annOpen }}" aria-controls="ann-list">
+<sc-if value="{{ annUnread }}" hint-placeholder-val="{{ true }}"><span class="ann-dot" aria-hidden="true"></span><span class="sr">New update.</span></sc-if>
+<span class="ann-k">{{ latestAnn.kicker }}</span>
+<span class="ann-t">{{ latestAnn.title }}</span>
+<svg class="i ann-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg>
+</button>
+<sc-if value="{{ annOpen }}" hint-placeholder-val="{{ false }}">
+<div class="ann-list" id="ann-list">
+<sc-for list="{{ announcements }}" as="a" hint-placeholder-count="1">
+<article class="ann-item"><p class="lbl">{{ a.kicker }}</p><h3 class="it">{{ a.title }}</h3><p>{{ a.body }}</p></article>
+</sc-for>
+</div>
+</sc-if>
+</div>
+</sc-if>
+
+<!-- ===== Header ===== -->
+<header class="top">
+<button class="tbtn tbtn-l" type="button" onClick="{{ openSearch }}"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l4.5 4.5"></path></svg>Search</button>
+<button class="logo-btn" type="button" onClick="{{ goHome }}" aria-label="Curated Corridors — Home"><img class="logo" src="images/logo-gold.png" alt="Curated Corridors"></button>
+<button class="tbtn tbtn-r" type="button" onClick="{{ openHelp }}"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M9.6 9.3a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2.2-2.4 3.6"></path><path d="M12 17.2v.1"></path></svg>Help</button>
+</header>
+
+<main class="main" id="top">
+
+<!-- ======================= HOME ======================= -->
+<sc-if value="{{ isHome }}" hint-placeholder-val="{{ true }}">
+<section class="hero" aria-labelledby="hero-title">
+<img class="hero-img" src="{{ homePhoto.url }}" alt="{{ homePhoto.alt }}">
+<div class="hero-fade" aria-hidden="true"></div>
+<div class="hero-body">
+<p class="lbl">Your Pocket Guide</p>
+<h1 id="hero-title">The Regal Corridor</h1>
+<p class="hero-sub">India · 16 – 27 March 2027</p>
+<div class="hero-rule" aria-hidden="true"></div>
+<div class="count" role="group" aria-label="{{ countAria }}"><span class="count-num">{{ countNum }}</span><span class="count-txt">{{ countLabel }}</span></div>
+<p class="route">Delhi · Agra · Jaipur · Tijara</p>
+</div>
+</section>
+<dl class="facts">
+<div><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5.5" width="16" height="14.5" rx="1"></rect><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4"></path></svg><span><dt>Dates</dt><dd>16 – 27 March</dd></span></div>
+<div><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14.5A7.5 7.5 0 1 1 9.5 5a6 6 0 0 0 9.5 9.5z"></path></svg><span><dt>Duration</dt><dd>12 days · 11 nights</dd></span></div>
+<div><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3"></circle><circle cx="16.5" cy="9.5" r="2.5"></circle><path d="M3.5 19c.6-3.3 2.8-5 5.5-5s4.9 1.7 5.5 5M14.5 14.3c2.6-.4 5 1 6 4.7"></path></svg><span><dt>Hosts</dt><dd>Yasmin &amp; Shaheen</dd></span></div>
+<div><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18.5V8M3 14h18v4.5M21 14v-2a3 3 0 0 0-3-3h-7v5"></path><circle cx="7" cy="11" r="1.8"></circle></svg><span><dt>Accommodation</dt><dd>5 curated stays</dd></span></div>
+</dl>
+
+<sc-if value="{{ isDuring }}" hint-placeholder-val="{{ false }}">
+<section class="today {{ todayDay.cityCls }}" aria-labelledby="today-title">
+<div class="today-head"><span class="lbl">Today · Day {{ todayDay.n }} of 12</span><span class="lbl">{{ todayDay.city }}</span></div>
+<div class="today-body">
+<h2 id="today-title">{{ todayDay.title }}</h2>
+<p>{{ todayDay.focus }}</p>
+<button class="btn b-main" type="button" onClick="{{ openToday }}">Open today's plan</button>
+</div>
+</section>
+</sc-if>
+
+<sc-if value="{{ isAfter }}" hint-placeholder-val="{{ false }}">
+<section class="today" aria-labelledby="home-after">
+<div class="today-head"><span class="lbl">Welcome home</span></div>
+<div class="today-body">
+<h2 id="home-after">Thank you for travelling with us.</h2>
+<p>Share your photographs and favourite moments, and tell us how the journey felt.</p>
+<sc-if value="{{ postVisible }}" hint-placeholder-val="{{ false }}"><button class="btn b-main" type="button" onClick="{{ goPost }}">Memories &amp; feedback</button></sc-if>
+</div>
+</section>
+</sc-if>
+
+<article class="note-card" aria-label="A note from your hosts">
+<p class="lbl">Before you begin</p>
+<p class="greet">{{ welcome.title }}</p>
+<p class="body">{{ welcome.body }}</p>
+<p class="sign">Yasmin &amp; Shaheen</p>
+<div class="note-rule" aria-hidden="true"></div>
+</article>
+
+<sc-if value="{{ showPrep }}" hint-placeholder-val="{{ true }}">
+<section class="prep" aria-labelledby="prep-title">
+<p class="lbl">Getting ready</p>
+<div class="prep-head"><h2 id="prep-title">Your preparation</h2></div>
+<div class="stack" style="margin-top: 16px">
+<button class="btn b-main" type="button" onClick="{{ openGetReady }}">Begin Pre-Trip Prep<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></button>
+<sc-if value="{{ onTripLocked }}" hint-placeholder-val="{{ true }}"><span class="btn b-off" role="note"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="1"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path></svg>On-Trip</span><p class="unlock">Unlocks on March 15</p></sc-if>
+<sc-if value="{{ onTripOpen }}" hint-placeholder-val="{{ false }}"><button class="btn b-line" type="button" onClick="{{ goOnTrip }}">On-Trip</button></sc-if>
+</div>
+</section>
+</sc-if>
+
+<div class="sec stack">
+<sc-if value="{{ itinOpen }}" hint-placeholder-val="{{ false }}"><button class="btn b-line" type="button" onClick="{{ goItinerary }}">View Itinerary</button></sc-if>
+<button class="btn b-gold" type="button" onClick="{{ openHelp }}">Need help?</button>
+</div>
+</sc-if>
+
+<!-- ======================= PRE-TRIP ======================= -->
+<sc-if value="{{ isPre }}" hint-placeholder-val="{{ false }}">
+<header class="head">
+<h1>Pre-Trip</h1>
+</header>
+<div class="folders">
+<sc-for list="{{ folders }}" as="f" hint-placeholder-count="6">
+<sc-if value="{{ f.isOpen }}" hint-placeholder-val="{{ true }}">
+<a class="folder {{ f.cls }}" href="#folder-content" onClick="{{ f.open }}" aria-label="{{ f.label }}: open folder">
+<span class="ftabrow"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M16 0 L16 16 L0 16 C8 16 12.5 10 16 0 Z"></path></svg><span class="ftab">Open</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M0 0 L0 16 L16 16 C8 16 3.5 10 0 0 Z"></path></svg></span>
+<span class="fbody"><span class="fname">{{ f.label }}</span><span class="fdesc">{{ f.desc }}</span><span class="ffoot"><span class="fgo">{{ f.goText }}<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></span></span>
+</a>
+</sc-if>
+<sc-if value="{{ f.isClosed }}" hint-placeholder-val="{{ false }}">
+<div class="folder {{ f.cls }}" aria-label="{{ f.label }}, {{ f.statusText }}">
+<span class="ftabrow"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M16 0 L16 16 L0 16 C8 16 12.5 10 16 0 Z"></path></svg><span class="ftab"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="1"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path></svg>Locked</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M0 0 L0 16 L16 16 C8 16 3.5 10 0 0 Z"></path></svg></span>
+<span class="fbody"><span class="fname">{{ f.label }}</span><span class="fdesc">{{ f.desc }}</span></span>
+</div>
+</sc-if>
+</sc-for>
+</div>
+
+<sc-if value="{{ hasOpenFolder }}" hint-placeholder-val="{{ true }}">
+<section class="sheet" id="folder-content" aria-labelledby="folder-title">
+<div class="sheet-head"><p class="lbl">Pre-Trip</p><h2 id="folder-title">{{ openFolder.label }}</h2><p class="sheet-intro">{{ openFolder.intro }}</p></div>
+
+<div class="block {{ openFolder.listCls }}" id="f-guides">
+<sc-for list="{{ openFolder.modules }}" as="m" hint-placeholder-count="4">
+<div class="mod-wrap">
+<sc-if value="{{ m.stepNo }}" hint-placeholder-val="{{ false }}"><span class="step-no" aria-hidden="true">{{ m.stepNo }}</span></sc-if>
+<sc-if value="{{ m.heading }}" hint-placeholder-val="{{ false }}"><h3 class="step-h">{{ m.heading }}</h3></sc-if>
+<sc-if value="{{ m.soonBox }}" hint-placeholder-val="{{ false }}"><div class="soonbox">Coming soon</div></sc-if>
+<sc-if value="{{ m.asDetails }}" hint-placeholder-val="{{ true }}">
+<details class="mod {{ m.cls }}">
+<summary><span class="mod-tx"><sc-if value="{{ m.when }}" hint-placeholder-val="{{ false }}"><span class="mod-when">{{ m.when }}</span></sc-if><span>{{ m.title }}</span></span><svg class="i plus" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></summary>
+<div class="mod-body">
+<sc-if value="{{ m.summary }}" hint-placeholder-val="{{ true }}"><p>{{ m.summary }}</p></sc-if>
+<sc-for list="{{ m.paras }}" as="p" hint-placeholder-count="0"><p>{{ p }}</p></sc-for>
+<sc-if value="{{ m.hasBullets }}" hint-placeholder-val="{{ false }}"><ul><sc-for list="{{ m.bullets }}" as="b" hint-placeholder-count="2"><li>{{ b }}</li></sc-for></ul></sc-if>
+<sc-if value="{{ m.note }}" hint-placeholder-val="{{ false }}"><p class="mod-note">{{ m.note }}</p></sc-if>
+<sc-for list="{{ m.links }}" as="l" hint-placeholder-count="0"><a class="ext" href="{{ l.url }}" target="_blank" rel="noopener">{{ l.label }}<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5h5v5M19 5l-8 8M18 14v5H5V6h5"></path></svg></a></sc-for>
+<sc-if value="{{ m.action.ready }}" hint-placeholder-val="{{ false }}"><a class="btn b-main" href="{{ m.action.url }}" target="_blank" rel="noopener">{{ m.action.label }}</a></sc-if>
+<sc-if value="{{ m.action.missing }}" hint-placeholder-val="{{ false }}"><span class="btn b-off" role="note">{{ m.action.label }} — link coming soon</span></sc-if>
+<sc-if value="{{ m.isSoon }}" hint-placeholder-val="{{ false }}"><span class="soon">Details coming soon</span></sc-if>
+</div>
+</details>
+</sc-if>
+</div>
+</sc-for>
+<sc-if value="{{ openFolder.footNote }}" hint-placeholder-val="{{ false }}"><p class="folder-foot">{{ openFolder.footNote }}</p></sc-if>
+</div>
+
+<sc-if value="{{ openFolder.hasReading }}" hint-placeholder-val="{{ false }}">
+<div class="block" id="f-reading">
+<h3>Books &amp; films</h3>
+<sc-for list="{{ reading }}" as="r" hint-placeholder-count="1"><div class="reading"><span class="lbl">{{ r.type }}</span><span class="reading-t">{{ r.title }}</span><span class="note">{{ r.creator }} — {{ r.note }}</span></div></sc-for>
+</div>
+</sc-if>
+
+</section>
+</sc-if>
+</sc-if>
+
+<!-- ======================= ITINERARY ======================= -->
+<sc-if value="{{ isItin }}" hint-placeholder-val="{{ false }}">
+<header class="head">
+<p class="lbl">Itinerary · 12 days</p>
+<h1>Day by day</h1>
+<sc-if value="{{ itinOpen }}" hint-placeholder-val="{{ true }}"><p class="lede">Tap a date to see the plan.</p></sc-if>
+</header>
+<sc-if value="{{ itinLocked }}" hint-placeholder-val="{{ false }}">
+<div class="lockpanel">
+<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="1"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path></svg>
+<p class="big">{{ itinLockText }}</p>
+<p class="note">The full day-by-day plan, with photographs and a sensory &amp; pace guide for every day, will appear here.</p>
+</div>
+</sc-if>
+<sc-if value="{{ itinOpen }}" hint-placeholder-val="{{ true }}">
+<div class="month"><span class="lbl">March 2027</span><span class="lbl">Day {{ selDay.n }} of 12</span></div>
+<div class="dates" role="group" aria-label="Choose a date">
+<sc-for list="{{ days }}" as="d" hint-placeholder-count="12">
+<button class="dtab {{ d.cityCls }} {{ d.tabCls }}" type="button" onClick="{{ d.pick }}" aria-pressed="{{ d.isSel }}" aria-label="{{ d.aria }}"><span class="d-dow">{{ d.dow }}</span><span class="d-num">{{ d.dnum }}</span></button>
+</sc-for>
+</div>
+<div class="legend" aria-hidden="true"><span class="c-delhi"><i></i>Delhi</span><span class="c-agra"><i></i>Agra</span><span class="c-jaipur"><i></i>Jaipur</span><span class="c-tijara"><i></i>Tijara</span></div>
+
+<div class="city {{ selDay.cityCls }}">
+<div class="city-over"><span class="city-k">{{ selDay.cityInfo.kicker }}</span><span class="city-n">{{ selDay.cityInfo.name }}</span><span class="city-e">{{ selDay.cityInfo.era }}</span></div>
+</div>
+
+<article class="day {{ selDay.cityCls }}" aria-labelledby="day-title">
+<div class="day-meta"><span class="lbl">Day {{ selDay.n2 }}</span><span class="lbl">{{ selDay.dateLong }}</span></div>
+<h2 id="day-title">{{ selDay.title }}</h2>
+<p class="day-focus">{{ selDay.focus }}</p>
+<ul class="tags">
+<sc-for list="{{ selDay.tagList }}" as="t" hint-placeholder-count="3"><li class="tag {{ t.cls }}">{{ t.label }}</li></sc-for>
+</ul>
+<dl class="glance">
+<div><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18.5V8M3 14h18v4.5M21 14v-2a3 3 0 0 0-3-3h-7v5"></path><circle cx="7" cy="11" r="1.8"></circle></svg><span><dt>Overnight</dt><dd>{{ selDay.stay }}</dd></span></div>
+<div><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3v8M5 3v5a2 2 0 0 0 4 0V3M7 11v10M16.5 21V3c-2.2 1-3.5 3.6-3.5 7v3h3.5"></path></svg><span><dt>Meals included</dt><dd>{{ selDay.mealsIn }}</dd></span></div>
+<div><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="6.5" width="17" height="12" rx="1.5"></rect><path d="M3.5 10h17M15.5 14.5h2"></path></svg><span><dt>Your own expense</dt><dd>{{ selDay.mealsOwn }}</dd></span></div>
+</dl>
+
+<section class="sense" aria-labelledby="sense-title">
+<div class="sense-head"><p class="lbl" id="sense-title">Indicative sensory &amp; pace profile</p><span class="sense-scale">1 calm · 5 intense</span></div>
+<div class="sense-row"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="8" r="2.6"></circle><circle cx="16" cy="8" r="2.6"></circle><path d="M3 19c.5-3 2.4-4.6 5-4.6s4.5 1.6 5 4.6M11 19c.5-3 2.4-4.6 5-4.6s4.5 1.6 5 4.6"></path></svg><span class="sense-name">{{ selDay.sR.crowds.label }}</span><span class="sense-val">{{ selDay.sR.crowds.text }}</span><span class="sense-bar {{ selDay.sR.crowds.cls }}" role="img" aria-label="{{ selDay.sR.crowds.aria }}"><sc-for list="{{ selDay.sR.crowds.segs }}" as="g" hint-placeholder-count="5"><i class="{{ g }}"></i></sc-for></span></div>
+<div class="sense-row"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"></path><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"></path></svg><span class="sense-name">{{ selDay.sR.sound.label }}</span><span class="sense-val">{{ selDay.sR.sound.text }}</span><span class="sense-bar {{ selDay.sR.sound.cls }}" role="img" aria-label="{{ selDay.sR.sound.aria }}"><sc-for list="{{ selDay.sR.sound.segs }}" as="g" hint-placeholder-count="5"><i class="{{ g }}"></i></sc-for></span></div>
+<div class="sense-row"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4.5c1.8 0 2.6 2 2.3 4.5-.3 2.6-1.2 4-2.6 4S5.4 11.7 5.6 9C5.8 6.6 6.4 4.5 8 4.5zM6 15.5h4.2c0 2.4-.8 3.5-2.1 3.5S6 18 6 15.5zM16 7.5c1.6 0 2.4 2 2.2 4.4-.2 2.6-1.1 4-2.5 4s-2.3-1.3-2.1-4c.2-2.4.8-4.4 2.4-4.4zM14 18.5h4.1c0 2.4-.8 3.5-2 3.5s-2.1-1-2.1-3.5z"></path></svg><span class="sense-name">{{ selDay.sR.energy.label }}</span><span class="sense-val">{{ selDay.sR.energy.text }}</span><span class="sense-bar {{ selDay.sR.energy.cls }}" role="img" aria-label="{{ selDay.sR.energy.aria }}"><sc-for list="{{ selDay.sR.energy.segs }}" as="g" hint-placeholder-count="5"><i class="{{ g }}"></i></sc-for></span></div>
+<p class="sense-note">{{ selDay.senseNote }}</p>
+<sc-if value="{{ selDay.senseIntense }}" hint-placeholder-val="{{ false }}"><p class="overwhelm"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.3-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.7-7 10-7 10z"></path></svg><span>{{ overwhelmText }}</span></p></sc-if>
+</section>
+
+<sc-if value="{{ selDay.showOps }}" hint-placeholder-val="{{ false }}">
+<div class="todaybox">
+<h3>{{ selDay.opsTitle }}</h3>
+<dl class="ops">
+<div class="wide"><dt>Key moments</dt><dd>{{ selDay.keyMoments }}</dd></div>
+<div><dt>Meeting time</dt><dd>{{ selDay.ops.meet }}</dd></div>
+<div><dt>Daily pace</dt><dd>{{ selDay.pace }}</dd></div>
+<div><dt>What to wear</dt><dd>{{ selDay.ops.wear }}</dd></div>
+<div><dt>What to carry</dt><dd>{{ selDay.ops.carry }}</dd></div>
+<div class="wide"><dt>Reminders</dt><dd>{{ selDay.ops.reminders }}</dd></div>
+</dl>
+</div>
+</sc-if>
+<sc-if value="{{ opsLocked }}" hint-placeholder-val="{{ true }}">
+<div class="locked"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="1"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path></svg><span>Meeting times, what to wear and what to carry appear here from 15&nbsp;March.</span></div>
+</sc-if>
+
+<h3 class="stops-h">The day, in order</h3>
+<ol class="stops">
+<sc-for list="{{ selDay.stopList }}" as="s" hint-placeholder-count="5">
+<li><details class="stop"><summary>
+<sc-if value="{{ s.hasImg }}" hint-placeholder-val="{{ false }}"><img class="stop-img" src="{{ s.img.url }}" alt="" loading="lazy"></sc-if>
+<sc-if value="{{ s.noImg }}" hint-placeholder-val="{{ true }}"><span class="stop-no">{{ s.no }}</span></sc-if>
+<span class="stop-tx">
+<sc-if value="{{ s.isCalm }}" hint-placeholder-val="{{ false }}"><span class="mood mood-calm"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10c2.5-2 4.5-2 7 0s4.5 2 7 0 3-1.4 4-1M3 15c2.5-2 4.5-2 7 0s4.5 2 7 0 3-1.4 4-1"></path></svg>Calm</span></sc-if>
+<sc-if value="{{ s.isIntense }}" hint-placeholder-val="{{ false }}"><span class="mood mood-intense"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M5.6 18.4l2.8-2.8M15.6 8.4l2.8-2.8"></path></svg>Intense</span></sc-if>
+<span class="stop-t">{{ s.t }}</span>
+</span>
+<svg class="i plus" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>
+</summary>
+<div class="stop-body"><sc-if value="{{ s.hasImg }}" hint-placeholder-val="{{ false }}"><img class="stop-photo" src="{{ s.img.url }}" alt="{{ s.img.alt }}" loading="lazy"></sc-if><p>{{ s.d }}</p></div>
+</details></li>
+</sc-for>
+</ol>
+<p class="note" style="margin-top: 10px">Timings are confirmed closer to departure. Traffic, weather or availability may shift the order.</p>
+</article>
+<div class="dnav">
+<sc-if value="{{ hasPrev }}" hint-placeholder-val="{{ true }}"><button class="btn b-line" type="button" onClick="{{ prevDay }}"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg>Day {{ prevN }}</button></sc-if>
+<sc-if value="{{ noPrev }}" hint-placeholder-val="{{ false }}"><span></span></sc-if>
+<sc-if value="{{ hasNext }}" hint-placeholder-val="{{ true }}"><button class="btn b-main" type="button" onClick="{{ nextDay }}">Day {{ nextN }}<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></button></sc-if>
+</div>
+</sc-if>
+</sc-if>
+
+<!-- ======================= ON-TRIP ======================= -->
+<sc-if value="{{ isOnTrip }}" hint-placeholder-val="{{ false }}">
+<header class="head">
+<p class="lbl">On-Trip</p>
+<h1>While we travel</h1>
+</header>
+<sc-if value="{{ onTripLocked }}" hint-placeholder-val="{{ true }}">
+<div class="lockpanel">
+<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="1"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path></svg>
+<p class="big">Unlocks on March&nbsp;15</p>
+<p class="note">Hotels, daily practical notes, city recommendations and contacts will open here.</p>
+</div>
+<div class="sec stack">
+<sc-if value="{{ itinOpen }}" hint-placeholder-val="{{ false }}"><button class="btn b-main" type="button" onClick="{{ goItinerary }}">View Itinerary</button></sc-if>
+<button class="btn b-gold" type="button" onClick="{{ openHelp }}">Need help?</button>
+</div>
+</sc-if>
+<sc-if value="{{ onTripOpen }}" hint-placeholder-val="{{ false }}">
+<div class="subtabs" role="group" aria-label="On-Trip sections">
+<sc-for list="{{ subtabs }}" as="t" hint-placeholder-count="4"><button class="subtab {{ t.cls }}" type="button" onClick="{{ t.pick }}" aria-pressed="{{ t.on }}">{{ t.label }}</button></sc-for>
+</div>
+
+<sc-if value="{{ sub.today }}" hint-placeholder-val="{{ true }}">
+<section class="today {{ planDay.cityCls }}" aria-labelledby="ot-today">
+<div class="today-head"><span class="lbl">{{ planLabel }}</span><span class="lbl">{{ planDay.city }}</span></div>
+<div class="today-body">
+<p class="lbl">{{ planDay.dateLong }}</p>
+<h2 id="ot-today">{{ planDay.title }}</h2>
+<dl class="ops" style="padding: 0">
+<div class="wide"><dt>Key moments</dt><dd>{{ planDay.keyMoments }}</dd></div>
+<div><dt>Meeting time</dt><dd>{{ planDay.ops.meet }}</dd></div>
+<div><dt>Meals included</dt><dd>{{ planDay.mealsIn }}</dd></div>
+<div><dt>What to wear</dt><dd>{{ planDay.ops.wear }}</dd></div>
+<div><dt>What to carry</dt><dd>{{ planDay.ops.carry }}</dd></div>
+<div class="wide"><dt>Reminders</dt><dd>{{ planDay.ops.reminders }}</dd></div>
+</dl>
+<button class="btn b-main" type="button" onClick="{{ openPlanDay }}">See the full day</button>
+</div>
+</section>
+</sc-if>
+
+<sc-if value="{{ sub.hotels }}" hint-placeholder-val="{{ false }}">
+<p class="note pad" style="margin-top: 16px">Hotel facilities listed by a property are not journey inclusions unless your itinerary says so.</p>
+<sc-for list="{{ hotels }}" as="h" hint-placeholder-count="5">
+<article class="hotel {{ h.cityCls }}">
+<p class="hotel-d">{{ h.dates }} · {{ h.city }}</p>
+<h3>{{ h.name }}</h3>
+<p>{{ h.intro }}</p>
+<sc-if value="{{ h.isNow }}" hint-placeholder-val="{{ false }}"><span class="now-badge">Tonight's stay</span></sc-if>
+<details class="mod"><summary><span>Practical details</span><svg class="i plus" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></summary><div class="mod-body"><p><strong>Address &amp; phone:</strong> {{ h.contact }}</p><p><strong>Dining:</strong> {{ h.dining }}</p><p><strong>Laundry:</strong> {{ h.laundry }}</p><p><strong>Facilities:</strong> {{ h.amenities }}</p></div></details>
+</article>
+</sc-for>
+</sc-if>
+
+<sc-if value="{{ sub.explore }}" hint-placeholder-val="{{ false }}">
+<div class="card"><h3>Eating out &amp; shopping</h3><ul class="plain"><sc-for list="{{ exploreNotes }}" as="n" hint-placeholder-count="3"><li>{{ n }}</li></sc-for></ul></div>
+<div class="pad" style="margin-top: 16px">
+<sc-for list="{{ explore }}" as="x" hint-placeholder-count="4">
+<details class="mod {{ x.cityCls }}"><summary><span>{{ x.city }}</span><svg class="i plus" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></summary>
+<div class="mod-body"><p class="lbl">On your itinerary</p><ul><sc-for list="{{ x.onRoute }}" as="r" hint-placeholder-count="2"><li>{{ r }}</li></sc-for></ul><p class="lbl">Hosts' picks</p><p>Restaurants, cafés, shopping, museums, wellness and getting around.</p><span class="soon">Details coming soon</span></div>
+</details>
+</sc-for>
+</div>
+</sc-if>
+
+<sc-if value="{{ sub.contacts }}" hint-placeholder-val="{{ false }}">
+<section class="emergency" aria-labelledby="em-title">
+<p class="lbl" id="em-title">Emergency in India</p>
+<p class="num">112</p>
+<p>National emergency number — police, fire and ambulance. Then call your hosts.</p>
+</section>
+<div class="card">
+<h3>Your contacts</h3>
+<sc-for list="{{ contacts }}" as="c" hint-placeholder-count="4">
+<div class="contact"><span class="lbl">{{ c.role }}</span><span class="contact-n">{{ c.name }}</span><sc-if value="{{ c.note }}" hint-placeholder-val="{{ false }}"><p>{{ c.note }}</p></sc-if>
+<sc-if value="{{ c.tel }}" hint-placeholder-val="{{ false }}"><a class="ext" href="tel:{{ c.tel }}">Call {{ c.phone }}</a></sc-if>
+<sc-if value="{{ c.email }}" hint-placeholder-val="{{ false }}"><a class="ext" href="mailto:{{ c.email }}">{{ c.email }}</a></sc-if>
+<sc-if value="{{ c.pending }}" hint-placeholder-val="{{ true }}"><span class="soon">Details coming soon</span></sc-if>
+</div>
+</sc-for>
+</div>
+</sc-if>
+</sc-if>
+</sc-if>
+
+<!-- ======================= POST-TRIP ======================= -->
+<sc-if value="{{ isPost }}" hint-placeholder-val="{{ false }}">
+<header class="head">
+<p class="lbl">Post-Trip</p>
+<h1>Kept from the Corridor</h1>
+<p class="lede">Your photographs, your thoughts and what comes next.</p>
+</header>
+<div class="post">
+<sc-for list="{{ postItems }}" as="p" hint-placeholder-count="6">
+<sc-if value="{{ p.url }}" hint-placeholder-val="{{ false }}"><a class="post-item" href="{{ p.url }}" target="_blank" rel="noopener"><span class="t">{{ p.title }}</span><span class="lbl">Open →</span></a></sc-if>
+<sc-if value="{{ p.noUrl }}" hint-placeholder-val="{{ true }}"><div class="post-item"><span class="t">{{ p.title }}</span><span class="lbl">Coming soon</span></div></sc-if>
+</sc-for>
+</div>
+</sc-if>
+</main>
+
+<footer class="footer">Curated Corridors</footer>
+
+<!-- ===== Bottom navigation ===== -->
+<nav class="nav" aria-label="Main">
+<button class="nbtn {{ nav.home }}" type="button" onClick="{{ goHome }}" aria-current="{{ cur.home }}"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10.5L12 4l8 6.5V20"></path><path d="M9.5 20v-5a2.5 2.5 0 0 1 5 0v5"></path></svg>Home</button>
+<button class="nbtn {{ nav.pre }}" type="button" onClick="{{ goPre }}" aria-current="{{ cur.pre }}"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 19V6.5h6l2 2h9V19z"></path><path d="M3.5 11h17"></path></svg>Pre-Trip</button>
+<button class="nbtn {{ nav.itin }}" type="button" onClick="{{ goItinerary }}" aria-current="{{ cur.itin }}"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5.5" width="16" height="14.5" rx="1"></rect><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4"></path></svg>Itinerary<sc-if value="{{ itinLocked }}" hint-placeholder-val="{{ true }}"><span class="sr">(locked until February)</span><svg class="i nlock" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="1"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path></svg></sc-if></button>
+<button class="nbtn {{ nav.on }}" type="button" onClick="{{ goOnTrip }}" aria-current="{{ cur.on }}"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><path d="M15.5 8.5l-2 5-5 2 2-5z"></path></svg>On-Trip<sc-if value="{{ onTripLocked }}" hint-placeholder-val="{{ true }}"><span class="sr">(locked until 15 March)</span><svg class="i nlock" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="1"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path></svg></sc-if></button>
+<sc-if value="{{ postVisible }}" hint-placeholder-val="{{ false }}"><button class="nbtn {{ nav.post }}" type="button" onClick="{{ goPost }}" aria-current="{{ cur.post }}"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="6" width="17" height="12" rx="1"></rect><path d="M12 6v12M15 9.5h3M15 12.5h3"></path></svg>Post-Trip</button></sc-if>
+</nav>
+
+<!-- ===== Need help? ===== -->
+<sc-if value="{{ helpOpen }}" hint-placeholder-val="{{ false }}">
+<div class="backdrop" onClick="{{ closeHelp }}">
+<div class="dlg" role="dialog" aria-modal="true" aria-labelledby="help-title" onClick="{{ stop }}">
+<div class="dlg-head"><div><p class="lbl">We're here for you</p><h2 id="help-title">Need help?</h2></div><button class="close" type="button" onClick="{{ closeHelp }}" aria-label="Close"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button></div>
+<sc-for list="{{ helpOptions }}" as="h" hint-placeholder-count="4">
+<sc-if value="{{ h.url }}" hint-placeholder-val="{{ true }}"><a class="hopt" href="{{ h.url }}" target="{{ h.target }}" rel="noopener"><span class="hi"><sc-if value="{{ h.isCall }}" hint-placeholder-val="{{ true }}"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3.5l1.5 4-2 1.5a11 11 0 0 0 6.5 6.5L16 14l4 1.5V19a1.5 1.5 0 0 1-1.6 1.5A16 16 0 0 1 3.5 5.6 1.5 1.5 0 0 1 5 4z"></path></svg></sc-if><sc-if value="{{ h.isChat }}" hint-placeholder-val="{{ false }}"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13a8 8 0 1 1 3.2 6.4L4 20l.8-3.4A8 8 0 0 1 4 13z"></path></svg></sc-if><sc-if value="{{ h.isForm }}" hint-placeholder-val="{{ false }}"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3.5" width="14" height="17" rx="1"></rect><path d="M8.5 8h7M8.5 12h7M8.5 16h4"></path></svg></sc-if><sc-if value="{{ h.isMail }}" hint-placeholder-val="{{ false }}"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="1"></rect><path d="M4 6.5l8 6 8-6"></path></svg></sc-if></span><span><span class="ht">{{ h.title }}</span><span class="hs">{{ h.sub }}</span></span></a></sc-if>
+<sc-if value="{{ h.noUrl }}" hint-placeholder-val="{{ false }}"><div class="hopt is-off"><span class="hi"><sc-if value="{{ h.isChat }}" hint-placeholder-val="{{ true }}"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13a8 8 0 1 1 3.2 6.4L4 20l.8-3.4A8 8 0 0 1 4 13z"></path></svg></sc-if><sc-if value="{{ h.isForm }}" hint-placeholder-val="{{ false }}"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3.5" width="14" height="17" rx="1"></rect><path d="M8.5 8h7M8.5 12h7M8.5 16h4"></path></svg></sc-if></span><span><span class="ht">{{ h.title }}</span><span class="hs">{{ h.sub }}</span></span></div></sc-if>
+</sc-for>
+<p class="privacy">Dietary needs, accessibility, arrival arrangements and other personal requests: please email Yasmin directly, never the group chat.</p>
+</div>
+</div>
+</sc-if>
+
+<!-- ===== Search ===== -->
+<sc-if value="{{ searchOpen }}" hint-placeholder-val="{{ false }}">
+<div class="backdrop" onClick="{{ closeSearch }}">
+<div class="dlg dlg-search" role="dialog" aria-modal="true" aria-labelledby="search-title" onClick="{{ stop }}">
+<div class="dlg-head"><div><p class="lbl">Find anything</p><h2 id="search-title">Search</h2></div><button class="close" type="button" onClick="{{ closeSearch }}" aria-label="Close"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button></div>
+<label class="sfield"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l4.5 4.5"></path></svg><span class="sr">Search your Pocket Guide</span><input id="cc-search" type="search" value="{{ query }}" onChange="{{ onQuery }}" placeholder="Try “visa”, “Holi” or “Taj”" autocomplete="off"></label>
+<sc-if value="{{ noQuery }}" hint-placeholder-val="{{ true }}">
+<div class="chips"><sc-for list="{{ suggestions }}" as="s" hint-placeholder-count="5"><button class="chip" type="button" onClick="{{ s.pick }}">{{ s.label }}</button></sc-for></div>
+</sc-if>
+<div style="margin-top: 14px" aria-live="polite">
+<sc-if value="{{ hasQuery }}" hint-placeholder-val="{{ false }}"><p class="note" style="margin-bottom: 10px">{{ resultCountText }}</p></sc-if>
+<sc-for list="{{ results }}" as="r" hint-placeholder-count="0"><button class="result" type="button" onClick="{{ r.go }}"><span class="result-w">{{ r.where }}</span><span class="result-t">{{ r.title }}</span></button></sc-for>
+</div>
+</div>
+</div>
+</sc-if>
+
+<!-- ===== Kolam opening (every load, skippable) ===== -->
+<sc-if value="{{ showIntro }}" hint-placeholder-val="{{ false }}">
+<div class="intro" role="dialog" aria-label="Welcome">
+<button class="intro-skip" type="button" onClick="{{ skipIntro }}">Skip</button>
+<div class="intro-mark">
+<img class="intro-logo" src="images/logo-gold.png" alt="Curated Corridors">
+<svg class="intro-kolam" viewBox="0 0 400 400" aria-hidden="true">
+<circle class="k-dot" cx="200" cy="40" r="4" style="animation-delay: 0.000s"></circle>
+<circle class="k-dot" cx="80" cy="80" r="4" style="animation-delay: 0.014s"></circle>
+<circle class="k-dot" cx="160" cy="80" r="4" style="animation-delay: 0.028s"></circle>
+<circle class="k-dot k-gold" cx="200" cy="80" r="4" style="animation-delay: 0.042s"></circle>
+<circle class="k-dot" cx="240" cy="80" r="4" style="animation-delay: 0.056s"></circle>
+<circle class="k-dot" cx="320" cy="80" r="4" style="animation-delay: 0.070s"></circle>
+<circle class="k-dot" cx="120" cy="120" r="4" style="animation-delay: 0.084s"></circle>
+<circle class="k-dot k-gold" cx="160" cy="120" r="4" style="animation-delay: 0.098s"></circle>
+<circle class="k-dot" cx="200" cy="120" r="4" style="animation-delay: 0.112s"></circle>
+<circle class="k-dot k-gold" cx="240" cy="120" r="4" style="animation-delay: 0.126s"></circle>
+<circle class="k-dot" cx="280" cy="120" r="4" style="animation-delay: 0.140s"></circle>
+<circle class="k-dot" cx="80" cy="160" r="4" style="animation-delay: 0.154s"></circle>
+<circle class="k-dot k-gold" cx="120" cy="160" r="4" style="animation-delay: 0.168s"></circle>
+<circle class="k-dot k-gold" cx="280" cy="160" r="4" style="animation-delay: 0.182s"></circle>
+<circle class="k-dot" cx="320" cy="160" r="4" style="animation-delay: 0.196s"></circle>
+<circle class="k-dot" cx="40" cy="200" r="4" style="animation-delay: 0.210s"></circle>
+<circle class="k-dot k-gold" cx="80" cy="200" r="4" style="animation-delay: 0.224s"></circle>
+<circle class="k-dot" cx="120" cy="200" r="4" style="animation-delay: 0.238s"></circle>
+<circle class="k-dot" cx="280" cy="200" r="4" style="animation-delay: 0.252s"></circle>
+<circle class="k-dot k-gold" cx="320" cy="200" r="4" style="animation-delay: 0.266s"></circle>
+<circle class="k-dot" cx="360" cy="200" r="4" style="animation-delay: 0.280s"></circle>
+<circle class="k-dot" cx="80" cy="240" r="4" style="animation-delay: 0.294s"></circle>
+<circle class="k-dot k-gold" cx="120" cy="240" r="4" style="animation-delay: 0.308s"></circle>
+<circle class="k-dot k-gold" cx="280" cy="240" r="4" style="animation-delay: 0.322s"></circle>
+<circle class="k-dot" cx="320" cy="240" r="4" style="animation-delay: 0.336s"></circle>
+<circle class="k-dot" cx="120" cy="280" r="4" style="animation-delay: 0.350s"></circle>
+<circle class="k-dot k-gold" cx="160" cy="280" r="4" style="animation-delay: 0.364s"></circle>
+<circle class="k-dot" cx="200" cy="280" r="4" style="animation-delay: 0.378s"></circle>
+<circle class="k-dot k-gold" cx="240" cy="280" r="4" style="animation-delay: 0.392s"></circle>
+<circle class="k-dot" cx="280" cy="280" r="4" style="animation-delay: 0.406s"></circle>
+<circle class="k-dot" cx="80" cy="320" r="4" style="animation-delay: 0.420s"></circle>
+<circle class="k-dot" cx="160" cy="320" r="4" style="animation-delay: 0.434s"></circle>
+<circle class="k-dot k-gold" cx="200" cy="320" r="4" style="animation-delay: 0.448s"></circle>
+<circle class="k-dot" cx="240" cy="320" r="4" style="animation-delay: 0.462s"></circle>
+<circle class="k-dot" cx="320" cy="320" r="4" style="animation-delay: 0.476s"></circle>
+<circle class="k-dot" cx="200" cy="360" r="4" style="animation-delay: 0.490s"></circle>
+<path class="k-line" pathLength="1" style="animation-delay: 0.55s" d="M180 40 A20 20 0 0 1 220 40 L220 160 A20 20 0 0 1 240 180 L360 180 A20 20 0 0 1 360 220 L240 220 A20 20 0 0 1 220 240 L220 360 A20 20 0 0 1 180 360 L180 240 A20 20 0 0 1 160 220 L40 220 A20 20 0 0 1 40 180 L160 180 A20 20 0 0 1 180 160 Z"></path>
+<path class="k-line" pathLength="1" style="animation-delay: 1.0s" d="M162 60 L238 60 A22 22 0 0 1 260 82 L260 318 A22 22 0 0 1 238 340 L162 340 A22 22 0 0 1 140 318 L140 82 A22 22 0 0 1 162 60 Z"></path>
+<path class="k-line" pathLength="1" style="animation-delay: 1.45s" d="M82 140 L318 140 A22 22 0 0 1 340 162 L340 238 A22 22 0 0 1 318 260 L82 260 A22 22 0 0 1 60 238 L60 162 A22 22 0 0 1 82 140 Z"></path>
+<path class="k-line" pathLength="1" style="animation-delay: 1.9s" d="M80 100 A20 20 0 1 1 100 80 L100 320 A20 20 0 1 1 80 300 L320 300 A20 20 0 1 1 300 320 L300 80 A20 20 0 1 1 320 100 Z"></path>
+</svg>
+</div>
+<p class="intro-line">Your Pocket Guide</p>
+</div>
+</sc-if>
+
+</div>
+</div>
+</template>
+<script>
+!function(n,t){"object"==typeof exports&&"undefined"!=typeof module?t(exports):"function"==typeof define&&define.amd?define(["exports"],t):t((n||self).preact={})}(this,function(n){var t,i,e,r,f,o,u,c,s,a,h,l,p,y,v,d,w="http://www.w3.org/2000/svg",_="http://www.w3.org/1999/xhtml",g=null,m=void 0,b={},k=[],x=/acit|ex(?:s|g|n|p|$)|rph|grid|ows|mnc|ntw|ine[ch]|zoo|^ord|itera/i,M=Array.isArray;function S(n,t){for(var i in t)n[i]=t[i];return n}function T(n){n&&n.parentNode&&n.parentNode.removeChild(n)}function $(n,i,e){var r,f,o,u={};for(o in i)"key"==o?r=i[o]:"ref"==o?f=i[o]:u[o]=i[o];if(arguments.length>2&&(u.children=arguments.length>3?t.call(arguments,2):e),"function"==typeof n&&n.defaultProps!=g)for(o in n.defaultProps)u[o]===m&&(u[o]=n.defaultProps[o]);return C(n,u,r,f,g)}function C(n,t,r,f,o){var u={type:n,props:t,key:r,ref:f,__k:g,__:g,__b:0,__e:g,__c:g,constructor:m,__v:o==g?++e:o,__i:-1,__u:0};return o==g&&i.vnode!=g&&i.vnode(u),u}function I(n){return n.children}function P(n,t){this.props=n,this.context=t}function j(n,t){if(t==g)return n.__?j(n.__,n.__i+1):g;for(var i;t<n.__k.length;t++)if((i=n.__k[t])!=g&&i.__e!=g)return i.__e;return"function"==typeof n.type?j(n):g}function A(n){if(n.__P&&n.__d){var t=n.__v,e=t.__e,r=[],f=[],o=S({},t);o.__v=t.__v+1,i.vnode&&i.vnode(o),E(n.__P,o,t,n.__n,n.__P.namespaceURI,32&t.__u?[e]:g,r,e==g?j(t):e,!!(32&t.__u),f),o.__v=t.__v,o.__.__k[o.__i]=o,J(r,o,f),t.__e=t.__=null,o.__e!=e&&H(o)}}function H(n){if((n=n.__)!=g&&n.__c!=g)return n.__e=n.__c.base=g,n.__k.some(function(t){if(t!=g&&t.__e!=g)return n.__e=n.__c.base=t.__e}),H(n)}function L(n){(!n.__d&&(n.__d=!0)&&f.push(n)&&!F.__r++||o!=i.debounceRendering)&&((o=i.debounceRendering)||u)(F)}function F(){try{for(var n,t=1;f.length;)f.length>t&&f.sort(c),n=f.shift(),t=f.length,A(n)}finally{f.length=F.__r=0}}function O(n,t,i,e,r,f,o,u,c,s,a){var h,l,p,y,v,d,w=e&&e.__k||k,_=t.length;for(c=z(i,t,w,c,_),h=0;h<_;h++)(p=i.__k[h])!=g&&(l=-1!=p.__i&&w[p.__i]||b,p.__i=h,d=E(n,p,l,r,f,o,u,c,s,a),y=p.__e,p.ref&&l.ref!=p.ref&&(l.ref&&R(l.ref,g,p),a.push(p.ref,p.__c||y,p)),v==g&&y!=g&&(v=y),4&p.__u?(c=N(p,c,n),l.__e&&(l.__e=g)):"function"==typeof p.type&&d!==m?c=d:y&&(c=y.nextSibling),p.__u&=-7);return i.__e=v,c}function z(n,t,i,e,r){var f,o,u,c,s,a=i.length,h=a,l=0;for(n.__k=new Array(r),f=0;f<r;f++)(o=t[f])!=g&&"boolean"!=typeof o&&"function"!=typeof o?("string"==typeof o||"number"==typeof o||"bigint"==typeof o||o.constructor==String?o=n.__k[f]=C(g,o,g,g,g):M(o)?o=n.__k[f]=C(I,{children:o},g,g,g):o.constructor===m&&o.__b>0?o=n.__k[f]=C(o.type,o.props,o.key,o.ref?o.ref:g,o.__v):n.__k[f]=o,c=f+l,o.__=n,o.__b=n.__b+1,s=o.__i=V(o,i,c,h),u=g,-1!=s&&(h--,(u=i[s])&&(u.__u|=2)),u==g||u.__v==g?(-1==s&&(r>a?l--:r<a&&l++),"function"!=typeof o.type&&(o.__u|=4)):s!=c&&(s==c-1?l--:s==c+1?l++:(s>c?l--:l++,o.__u|=4))):n.__k[f]=g;if(h)for(f=0;f<a;f++)(u=i[f])!=g&&0==(2&u.__u)&&(u.__e==e&&(e=j(u)),U(u,u));return e}function N(n,t,i){var e,r;if("function"==typeof n.type){for(e=n.__k,r=0;e&&r<e.length;r++)e[r]&&(e[r].__=n,t=N(e[r],t,i));return t}n.__e!=t&&(t&&n.type&&!t.parentNode&&(t=j(n)),t=i.insertBefore(n.__e,t||g));do{t=t&&t.nextSibling}while(t!=g&&8==t.nodeType);return t}function V(n,t,i,e){var r,f,o,u=n.key,c=n.type,s=t[i],a=s!=g&&0==(2&s.__u);if(s===g&&null==u||a&&u==s.key&&c==s.type)return i;if(e>(a?1:0))for(r=i-1,f=i+1;r>=0||f<t.length;)if((s=t[o=r>=0?r--:f++])!=g&&0==(2&s.__u)&&u==s.key&&c==s.type)return o;return-1}function q(n,t,i){"-"==t[0]?n.setProperty(t,i==g?"":i):n[t]=i==g?"":"number"!=typeof i||x.test(t)?i:i+"px"}function B(n,t,i,e,r){var f,o;n:if("style"==t)if("string"==typeof i)n.style.cssText=i;else{if("string"==typeof e&&(n.style.cssText=e=""),e)for(t in e)i&&t in i||q(n.style,t,"");if(i)for(t in i)e&&i[t]==e[t]||q(n.style,t,i[t])}else if("o"==t[0]&&"n"==t[1])f=t!=(t=t.replace(l,"$1")),o=t.toLowerCase(),t=o in n||"onFocusOut"==t||"onFocusIn"==t?o.slice(2):t.slice(2),n.l||(n.l={}),n.l[t+f]=i,i?e?i[h]=e[h]:(i[h]=p,n.addEventListener(t,f?v:y,f)):n.removeEventListener(t,f?v:y,f);else{if(r==w)t=t.replace(/xlink(H|:h)/,"h").replace(/sName$/,"s");else if("width"!=t&&"height"!=t&&"href"!=t&&"list"!=t&&"form"!=t&&"tabIndex"!=t&&"download"!=t&&"rowSpan"!=t&&"colSpan"!=t&&"role"!=t&&"popover"!=t&&t in n)try{n[t]=i==g?"":i;break n}catch(n){}"function"==typeof i||(i==g||!1===i&&"-"!=t[4]?n.removeAttribute(t):n.setAttribute(t,"popover"==t&&1==i?"":i))}}function D(n){return function(t){if(this.l){var e=this.l[t.type+n];if(t[a]==g)t[a]=p++;else if(t[a]<e[h])return;return e(i.event?i.event(t):t)}}}function E(n,t,e,r,f,o,u,c,s,a){var h,l,p,y,v,d,w,_,b,x,$,C,A,H,L,F,z=t.type;if(t.constructor!==m)return g;128&e.__u&&(s=!!(32&e.__u),o=[c=t.__e=e.__e]),(h=i.__b)&&h(t);n:if("function"==typeof z){l=u.length;try{if(b=t.props,x=z.prototype&&z.prototype.render,$=(h=z.contextType)&&r[h.__c],C=h?$?$.props.value:h.__:r,e.__c?_=(p=t.__c=e.__c).__=p.__E:(x?t.__c=p=new z(b,C):(t.__c=p=new P(b,C),p.constructor=z,p.render=W),$&&$.sub(p),p.state||(p.state={}),p.__n=r,y=p.__d=!0,p.__h=[],p._sb=[]),x&&p.__s==g&&(p.__s=p.state),x&&z.getDerivedStateFromProps!=g&&(p.__s==p.state&&(p.__s=S({},p.__s)),S(p.__s,z.getDerivedStateFromProps(b,p.__s))),v=p.props,d=p.state,p.__v=t,y)x&&z.getDerivedStateFromProps==g&&p.componentWillMount!=g&&p.componentWillMount(),x&&p.componentDidMount!=g&&p.__h.push(p.componentDidMount);else{if(x&&z.getDerivedStateFromProps==g&&b!==v&&p.componentWillReceiveProps!=g&&p.componentWillReceiveProps(b,C),t.__v==e.__v||!p.__e&&p.shouldComponentUpdate!=g&&!1===p.shouldComponentUpdate(b,p.__s,C)){t.__v!=e.__v&&(p.props=b,p.state=p.__s,p.__d=!1),t.__e=e.__e,t.__k=e.__k,t.__k.some(function(n){n&&(n.__=t)}),k.push.apply(p.__h,p._sb),p._sb=[],p.__h.length&&u.push(p),c=j(e);break n}p.componentWillUpdate!=g&&p.componentWillUpdate(b,p.__s,C),x&&p.componentDidUpdate!=g&&p.__h.push(function(){p.componentDidUpdate(v,d,w)})}if(p.context=C,p.props=b,p.__P=n,p.__e=!1,A=i.__r,H=0,x)p.state=p.__s,p.__d=!1,A&&A(t),h=p.render(p.props,p.state,p.context),k.push.apply(p.__h,p._sb),p._sb=[];else do{p.__d=!1,A&&A(t),h=p.render(p.props,p.state,p.context),p.state=p.__s}while(p.__d&&++H<25);p.state=p.__s,p.getChildContext!=g&&(r=S(S({},r),p.getChildContext())),x&&!y&&p.getSnapshotBeforeUpdate!=g&&(w=p.getSnapshotBeforeUpdate(v,d)),L=h!=g&&h.type===I&&h.key==g?K(h.props.children):h,c=O(n,M(L)?L:[L],t,e,r,f,o,u,c,s,a),p.base=t.__e,t.__u&=-161,p.__h.length&&u.push(p),_&&(p.__E=p.__=g)}catch(n){if(u.length=l,t.__v=g,s||o!=g){if(n.then){for(t.__u|=s?160:128;c&&8==c.nodeType&&c.nextSibling;)c=c.nextSibling;o!=g&&(o[o.indexOf(c)]=g),t.__e=c}else if(o!=g)for(F=o.length;F--;)T(o[F])}else t.__e=e.__e;t.__k==g&&(t.__k=e.__k||[]),n.then||G(t),i.__e(n,t,e)}}else o==g&&t.__v==e.__v?(t.__k=e.__k,t.__e=e.__e):c=t.__e=Q(e.__e,t,e,r,f,o,u,s,a);return(h=i.diffed)&&h(t),128&t.__u?void 0:c}function G(n){n&&(n.__c&&(n.__c.__e=!0),n.__k&&n.__k.some(G))}function J(n,t,e){for(var r=0;r<e.length;r++)R(e[r],e[++r],e[++r]);i.__c&&i.__c(t,n),n.some(function(t){try{n=t.__h,t.__h=[],n.some(function(n){n.call(t)})}catch(n){i.__e(n,t.__v)}})}function K(n){return"object"!=typeof n||n==g||n.__b>0?n:M(n)?n.map(K):n.constructor!==m?null:S({},n)}function Q(n,e,r,f,o,u,c,s,a){var h,l,p,y,v,d,k,x=r.props||b,S=e.props,$=e.type;if("svg"==$?o=w:"math"==$?o="http://www.w3.org/1998/Math/MathML":o||(o=_),u!=g)for(h=0;h<u.length;h++)if((v=u[h])&&"setAttribute"in v==!!$&&($?v.localName==$:3==v.nodeType)){n=v,u[h]=g;break}if(n==g){if($==g)return document.createTextNode(S);n=document.createElementNS(o,$,S.is&&S),s&&(i.__m&&i.__m(e,u),s=!1),u=g}if($==g)x===S||s&&n.data==S||(n.data=S);else{if(u="textarea"==$&&S.defaultValue!=g?g:u&&t.call(n.childNodes),!s&&u!=g)for(x={},h=0;h<n.attributes.length;h++)x[(v=n.attributes[h]).name]=v.value;for(h in x)v=x[h],"dangerouslySetInnerHTML"==h?p=v:"children"==h||h in S||"value"==h&&"defaultValue"in S||"checked"==h&&"defaultChecked"in S||B(n,h,g,v,o);for(h in S)v=S[h],"children"==h?y=v:"dangerouslySetInnerHTML"==h?l=v:"value"==h?d=v:"checked"==h?k=v:s&&"function"!=typeof v||x[h]===v||B(n,h,v,x[h],o);if(l)s||p&&(l.__html==p.__html||l.__html==n.innerHTML)||(n.innerHTML=l.__html),e.__k=[];else if(p&&(n.innerHTML=""),O("template"==e.type?n.content:n,M(y)?y:[y],e,r,f,"foreignObject"==$?_:o,u,c,u?u[0]:r.__k&&j(r,0),s,a),u!=g)for(h=u.length;h--;)T(u[h]);s&&"textarea"!=$||(h="value","progress"==$&&d==g?n.removeAttribute("value"):d!=m&&(d!==n[h]||"progress"==$&&!d||"option"==$&&d!=x[h])&&B(n,h,d,x[h],o),h="checked",k!=m&&k!=n[h]&&B(n,h,k,x[h],o))}return n}function R(n,t,e){try{if("function"==typeof n){var r="function"==typeof n.__u;r&&n.__u(),r&&t==g||(n.__u=n(t))}else n.current=t}catch(n){i.__e(n,e)}}function U(n,t,e){var r,f;if(i.unmount&&i.unmount(n),(r=n.ref)&&(r.current&&r.current!=n.__e||R(r,g,t)),(r=n.__c)!=g){if(r.componentWillUnmount)try{r.componentWillUnmount()}catch(n){i.__e(n,t)}r.base=r.__P=r.__n=g}if(r=n.__k)for(f=0;f<r.length;f++)r[f]&&U(r[f],t,e||"function"!=typeof n.type);e||T(n.__e),n.__c=n.__=n.__e=m}function W(n,t,i){return this.constructor(n,i)}function X(n,e,r){var f,o,u,c;e==document&&(e=document.documentElement),i.__&&i.__(n,e),o=(f="function"==typeof r)?g:r&&r.__k||e.__k,u=[],c=[],E(e,n=(!f&&r||e).__k=$(I,g,[n]),o||b,b,e.namespaceURI,!f&&r?[r]:o?g:e.firstChild?t.call(e.childNodes):g,u,!f&&r?r:o?o.__e:e.firstChild,f,c),J(u,n,c),n.props.children=g}t=k.slice,i={__e:function(n,t,i,e){for(var r,f,o;t=t.__;)if((r=t.__c)&&!r.__)try{if((f=r.constructor)&&f.getDerivedStateFromError!=g&&(r.setState(f.getDerivedStateFromError(n)),o=r.__d),r.componentDidCatch!=g&&(r.componentDidCatch(n,e||{}),o=r.__d),o)return r.__E=r}catch(t){n=t}throw n}},e=0,r=function(n){return n!=g&&n.constructor===m},P.prototype.setState=function(n,t){var i;i=this.__s!=g&&this.__s!=this.state?this.__s:this.__s=S({},this.state),"function"==typeof n&&(n=n(S({},i),this.props)),n&&S(i,n),n!=g&&this.__v&&(t&&this._sb.push(t),L(this))},P.prototype.forceUpdate=function(n){this.__v&&(this.__e=!0,n&&this.__h.push(n),L(this))},P.prototype.render=I,f=[],u="function"==typeof Promise?Promise.prototype.then.bind(Promise.resolve()):setTimeout,c=function(n,t){return n.__v.__b-t.__v.__b},F.__r=0,s=Math.random().toString(8),a="__d"+s,h="__a"+s,l=/(PointerCapture)$|Capture$/i,p=0,y=D(!1),v=D(!0),d=0,n.Component=P,n.Fragment=I,n.cloneElement=function(n,i,e){var r,f,o,u,c=S({},n.props);for(o in n.type&&n.type.defaultProps&&(u=n.type.defaultProps),i)"key"==o?r=i[o]:"ref"==o?f=i[o]:c[o]=i[o]===m&&u!=m?u[o]:i[o];return arguments.length>2&&(c.children=arguments.length>3?t.call(arguments,2):e),C(n.type,c,r||n.key,f||n.ref,g)},n.createContext=function(n){function t(n){var i,e;return this.getChildContext||(i=new Set,(e={})[t.__c]=this,this.getChildContext=function(){return e},this.componentWillUnmount=function(){i=g},this.shouldComponentUpdate=function(n){this.props.value!=n.value&&i.forEach(function(n){n.__e=!0,L(n)})},this.sub=function(n){i.add(n);var t=n.componentWillUnmount;n.componentWillUnmount=function(){i&&i.delete(n),t&&t.call(n)}}),n.children}return t.__c="__cC"+d++,t.__=n,t.Provider=t.__l=(t.Consumer=function(n,t){return n.children(t)}).contextType=t,t},n.createElement=$,n.createRef=function(){return{current:g}},n.h=$,n.hydrate=function n(t,i){X(t,i,n)},n.isValidElement=r,n.options=i,n.render=X,n.toChildArray=function n(t,i){return i=i||[],t==g||"boolean"==typeof t||(M(t)?t.some(function(t){n(t,i)}):i.push(t)),i}});
+//# sourceMappingURL=preact.umd.js.map
+
+</script>
+<script>
+
+(function () {
+  var h = preact.h;
+  /* A small renderer for the guide's template: {{ holes }}, <sc-if>, <sc-for>. */
+  function DCLogic(props) { preact.Component.call(this, props); }
+  DCLogic.prototype = Object.create(preact.Component.prototype);
+  DCLogic.prototype.constructor = DCLogic;
+  window.DCLogic = DCLogic;
+
+  var HOLE = /\{\{\s*([^}]+?)\s*\}\}/g, WHOLE = /^\s*\{\{\s*([^}]+?)\s*\}\}\s*$/;
+  function lookup(path, scopes) {
+    if (path === 'true') return true; if (path === 'false') return false;
+    if (path === 'null') return null; if (/^-?\d+(\.\d+)?$/.test(path)) return Number(path);
+    if (/^(['"]).*\1$/.test(path)) return path.slice(1, -1);
+    var parts = path.split('.'), first = parts[0], cur;
+    for (var i = scopes.length - 1; i >= 0; i--) { if (scopes[i] && first in scopes[i]) { cur = scopes[i][first]; break; } }
+    for (var k = 1; k < parts.length; k++) { if (cur == null) return undefined; cur = cur[parts[k]]; }
+    return cur;
+  }
+  function interp(str, scopes) { return str.replace(HOLE, function (_, p) { var v = lookup(p, scopes); return v == null ? '' : String(v); }); }
+  function value(str, scopes) { var m = str.match(WHOLE); return m ? lookup(m[1], scopes) : interp(str, scopes); }
+
+  function kids(nodes, scopes) {
+    var out = [];
+    for (var i = 0; i < nodes.length; i++) { var r = node(nodes[i], scopes); if (r == null) continue; if (Array.isArray(r)) out.push.apply(out, r); else out.push(r); }
+    return out;
+  }
+  function node(n, scopes) {
+    if (n.nodeType === 3) { return n.nodeValue.indexOf('{{') >= 0 ? interp(n.nodeValue, scopes) : n.nodeValue; }
+    if (n.nodeType !== 1) return null;
+    var tag = n.localName;
+    if (tag === 'sc-if') { return value(n.getAttribute('value') || '', scopes) ? kids(n.childNodes, scopes) : null; }
+    if (tag === 'sc-for') {
+      var list = value(n.getAttribute('list') || '', scopes) || [], as = n.getAttribute('as') || 'item', out = [];
+      for (var j = 0; j < list.length; j++) { var sc = {}; sc[as] = list[j]; sc.$index = j; out.push.apply(out, kids(n.childNodes, scopes.concat([sc]))); }
+      return out;
+    }
+    var p = {}, attrs = n.attributes;
+    for (var a = 0; a < attrs.length; a++) {
+      var name = attrs[a].name, raw = attrs[a].value;
+      if (name.indexOf('hint-') === 0) continue;
+      var v = raw.indexOf('{{') >= 0 ? value(raw, scopes) : raw;
+      if (name.slice(0, 2) === 'on') {
+        name = name.toLowerCase();
+        if (name === 'onchange' && tag === 'input' && n.getAttribute('type') !== 'checkbox') name = 'oninput';
+        if (typeof v !== 'function') continue;
+      }
+      if ((name === 'checked' || name === 'disabled') && typeof v === 'string') v = v !== 'false';
+      p[name] = v;
+    }
+    var c = (tag === 'template') ? [] : kids((n.content || n).childNodes, scopes);
+    return h.apply(null, [tag, p].concat(c));
+  }
+
+  window.__mount = function (Comp, defaults) {
+    var tpl = document.getElementById('guide-template').content;
+    var root = tpl.firstElementChild ? tpl : tpl;
+    var render = Comp.prototype.render;
+    Comp.prototype.render = function () { return h(preact.Fragment, null, kids(root.childNodes, [this.renderVals()])); };
+    preact.render(h(Comp, defaults), document.getElementById('app'));
+  };
+})();
+
+</script>
+<script>
+
+/* =====================================================================
+   CURATED CORRIDORS · YOUR POCKET GUIDE — CONTENT CONFIGURATION
+   Everything guests read lives in PORTAL below; layout lives in the
+   markup above. Visibility states: "published" | "coming-soon" |
+   "scheduled" (with releaseAt; "before" says what shows until then) |
+   "hidden" | "archived". Times are India Standard Time (+05:30).
+   null = not supplied yet, shown as "Details coming soon".
+   ===================================================================== */
+/* Images: entries marked guide:true come from the Digital Museum Guide. The
+   rest are Wikimedia Commons photographs, listed under Image credits. */
+const PHOTOS = {
+ "hero_colonnade": { "url": "images/hero_colonnade.jpg", "alt": "Carved red sandstone colonnades leading to a pointed archway" }
+};
+
+const PORTAL = {
+  journey: { name: 'The Regal Corridor', edition: 'Festive Edition', start: '2027-03-16', days: 12 },
+  homePhoto: { photo: 'hero_colonnade' },
+  welcome: {
+    title: 'Welcome to your Pocket Guide',
+    body: 'Your one-stop guide to the Regal Corridor, before and during the journey. Here you’ll find everything you need to prepare for India, discover the places we’ll visit and make the most of our time together.'
+  },
+
+  sections: {
+    itinerary: { status: 'coming-soon', lockText: 'Opens in February' },
+    onTrip:   { status: 'scheduled', releaseAt: '2027-03-15T00:00:00+05:30', before: 'locked' },
+    postTrip: { status: 'scheduled', releaseAt: '2027-03-28T00:00:00+05:30', before: 'hidden' }
+  },
+
+  /* Only very important information. Set an old item to 'archived' to remove it. kicker = small label in the bar. */
+  announcements: [
+    { id: 'a-2027-01-toronto', date: '2026-12-27', status: 'published', kicker: 'Upcoming event',
+      title: '30 Jan · Toronto-area meet-up',
+      body: 'An informal get-together for guests in and around Toronto. Details to be shared on WhatsApp soon.' },
+    { id: 'a-2026-12-pack-smart', date: '2026-12-26', status: 'archived', kicker: 'Update',
+      title: 'Pack Smart is open',
+      body: 'What to wear, what to keep in your day bag, and a packing checklist you can tick off on your phone. Find it in Pre-Trip, Folder 02.' },
+    { id: 'a-2026-12-portal-open', date: '2026-12-07', status: 'archived', kicker: 'Update',
+      title: 'Your Pocket Guide is open',
+      body: 'Start with Get Ready: your preparation checklist, plus guidance on visas, flights and insurance. More folders will open as departure approaches.' }
+  ],
+
+  links: {
+    readinessForm: null,
+    specialRequestsForm: null,
+    feedbackForm: null,
+    photoAlbum: null,
+    whatsappGroup: 'https://chat.whatsapp.com/FstpKX6izfH8UB9jygSpLU',
+    whatsappHosts: null,
+    orientation: null,
+    futureJourneys: 'https://www.curatedcorridors.com/',
+    generalEmail: 'yasmin.hussain@traveledge.com'
+  },
+
+  /* Pre-Trip folders, in display order. A folder's content only shows once its status is published.
+     Get Ready uses steps: each module is one numbered step (when = small label above the title). */
+  folders: [
+    { id: 'getReady', label: 'Get Ready', cls: 'f1', status: 'published', extras: ['steps'],
+      desc: 'Before you fly: travel insurance, extensions, flights, your info form and e-Visa.',
+      intro: 'Below are the steps you can start working on now. Tap each box to learn more.',
+      /* heading = step name above the box; title = the box's own line. A coming-soon step shows a plain Coming soon box. */
+      modules: [
+        { id: 'gr-insurance', heading: 'Travel insurance', title: 'Cover that travels with you', status: 'published',
+          summary: 'Travel insurance is mandatory for this journey.',
+          bullets: ['Choose cover that includes medical care, emergency evacuation, trip interruption and baggage.', 'Save your insurer’s 24-hour assistance number on your phone.'] },
+        { id: 'gr-extensions', heading: 'Extensions', title: 'Arriving early or staying on?', status: 'published',
+          summary: 'An extra night before the journey (recommended, see Flights) or a few days after it? Decide before you book flights.',
+          bullets: ['Email Yasmin with the dates you have in mind, and we can arrange extra hotel nights and transfers.', 'Not extending? Go straight to the next step.'],
+          links: [{ label: 'Email Yasmin', url: 'mailto:yasmin.hussain@traveledge.com' }] },
+        { id: 'gr-flights', heading: 'Flights', title: 'Land a day early if you can', status: 'published',
+          summary: 'International flights aren’t included, so please book your own. Ask us if you’d like help.',
+          bullets: ['The journey begins in Delhi on 16 March. We recommend arriving at least a day earlier, to adjust to jet lag before the programme starts.', 'The journey ends after breakfast on 27 March.', 'Airport transfers on 16 and 27 March are included. If you arrive earlier, we can arrange yours.'] },
+        { id: 'gr-form', heading: 'Traveller Info Form', title: 'Your details, shared privately', status: 'coming-soon',
+          summary: 'One short, private form for your flight details, dietary needs, emergency contact and comfort preferences. Send it once your flights are booked.',
+          note: 'Your answers go only to your hosts and are never shown in this guide.',
+          action: { label: 'Open the Traveller Info Form', link: 'readinessForm' } },
+        { id: 'gr-visa', heading: 'e-Visa', title: 'Apply from mid-February', status: 'published',
+          summary: 'Most travellers need an e-Visa for India. Applications for the 30-day e-Tourist Visa open about a month before arrival, so from mid-February 2027.',
+          bullets: ['Apply on the official government website only.', 'Your passport needs at least six months’ validity from your arrival date, and two blank pages.', 'Print your e-Visa approval and carry it with your passport.'],
+          links: [{ label: 'Official India e-Visa website', url: 'https://indianvisaonline.gov.in/evisa/' }] }
+      ] },
+    { id: 'packSmart', label: 'Pack Smart', cls: 'f2', status: 'published', extras: [],
+      desc: 'What to wear, shoes, your day bag, Holi and travel essentials.',
+      intro: 'Late March brings warm, sunny afternoons and pleasant mornings. Pack light: laundry services are available at all hotels, at a cost.',
+      footNote: 'Forgotten something? Most everyday essentials, from toiletries to light cotton clothing, are easy to find in India, so there’s no need to over-pack.',
+      modules: [
+        { id: 'ps-wear', title: 'What to wear', status: 'published',
+          bullets: ['Breathable linen and cotton keep you coolest.', 'Clothes that cover shoulders and knees are respectful at temples and in older neighbourhoods.', 'A light layer for cool mornings and air-conditioned rooms.', 'One or two smarter outfits for evening dinners.'] },
+        { id: 'ps-shoes', title: 'Shoes', status: 'published',
+          bullets: ['Comfortable, broken-in walking shoes with good grip for marble floors and sandstone steps.', 'An easy slip-on pair, as shoes come off at temples, mosques and gurudwaras.'] },
+        { id: 'ps-day-bag', title: 'Your day bag', status: 'published',
+          bullets: ['Water bottle, sun hat, sunglasses and high-SPF sunscreen.', 'A light scarf, for the sun or to cover your head and shoulders at sacred sites.', 'An N95 face mask, for protection from city pollution.', 'Tissues, hand sanitiser and any personal remedies.'] },
+        { id: 'ps-holi', title: 'Holi at Khas Bagh', status: 'published',
+          summary: 'Holi outfits and preparation kits are provided, so there’s no need to pack special clothes.',
+          bullets: ['Wear comfortable walking footwear, closed or open, with slip-free soles. The ground gets wet with water and colour, and can be slippery.'] },
+        { id: 'ps-essentials', title: 'Documents & essentials', status: 'published',
+          bullets: ['Passport, printed e-Visa and insurance details, with copies kept separately.', 'Prescription medicines in their original packaging, in your carry-on.', 'A universal travel adapter, plus a power bank in your carry-on.'] }
+      ] },
+    { id: 'discover', label: 'Discover India', cls: 'f3', status: 'coming-soon', extras: ['reading'],
+      desc: 'Culture, customs and etiquette, plus books and films to enjoy before you go.',
+      intro: 'A short cultural orientation: the places we’ll visit, how everyday life works, and what to read and watch before you go.',
+      modules: [
+        { id: 'di-intro', title: 'The Corridor in context', status: 'published',
+          paras: ['Our route moves from the layered monuments and markets of Delhi to Mughal marble and craft in Agra, the forts, bazaars and textile traditions of Jaipur, and the quiet of Tijara’s fort.', 'The pace leaves room to notice stone inlay, block-printed cloth, regional kitchens and courtyard light.'] },
+        { id: 'di-etiquette', title: 'Customs & etiquette', status: 'published',
+          bullets: ['“Namaste”, with palms together, is a warm greeting for anyone.', 'Dress modestly at religious sites, and cover your head at gurudwaras and some mosques. A scarf works well.', 'Shoes come off before entering temples, mosques, gurudwaras and many homes.', 'Use your right hand to give, receive and eat.', 'Ask before photographing people, artisans or worshippers, and follow photography signs.', 'Friendly bargaining is normal in markets, but not in fixed-price shops.'] },
+        { id: 'di-holi', title: 'Holi, the festival of colour', status: 'published',
+          paras: ['Holi marks the end of winter and the arrival of spring with colour, music, sweets and play.', 'On 22 March 2027 we celebrate privately at Khas Bagh in Jaipur.'] }
+      ] },
+    { id: 'tips', label: 'Travel Tips', cls: 'f4', status: 'coming-soon', extras: [],
+      desc: 'Money, tipping, food and water, health and staying connected.',
+      intro: 'Practical know-how for money, meals and staying well on the road.',
+      modules: [
+        { id: 'tt-money', title: 'Money & payments', status: 'published',
+          bullets: ['Carry a modest amount of rupees for small stalls, cafés and personal tips.', 'Cards are widely accepted at hotels and established shops. Tell your bank your travel dates.'] },
+        { id: 'tt-tipping', title: 'Tipping', status: 'published',
+          bullets: ['Gratuities for the included programme are covered.', 'Not included: tips at meals that aren’t part of the programme, and for hotel porters bringing luggage to your room.'] },
+        { id: 'tt-food', title: 'Food & water safety', status: 'published',
+          bullets: ['Drink only sealed bottled water or hotel-filtered water, and skip ice at street stalls.', 'Freshly cooked, hot food is the safest choice. Peel fruit yourself.', 'Tell your hosts about allergies or spice preferences in advance.'] },
+        { id: 'tt-health', title: 'Health', status: 'published',
+          bullets: ['Drink water regularly; electrolyte sachets help on warm days.', 'See your travel health clinic before you go for personal medical advice.'] },
+        { id: 'tt-connect', title: 'Staying connected', status: 'published',
+          bullets: ['WhatsApp is our main group channel during the journey.', 'An international roaming plan or travel eSIM keeps maps and messages working on the move. Hotels have Wi-Fi.'] }
+      ] },
+    { id: 'arrival', label: 'Arrival', cls: 'f5', status: 'coming-soon', extras: [],
+      desc: 'Landing in Delhi and your first hour in India, step by step.',
+      intro: 'Landing after a long flight should feel reassuring and clear. Here is how your arrival in New Delhi works.',
+      modules: [
+        { id: 'ar-card', title: 'Electronic arrival card', status: 'coming-soon',
+          summary: 'Guidance on India’s digital arrival declaration, and when to complete it.' },
+        { id: 'ar-first-60', title: 'Your first 60 minutes', status: 'published', summary: 'From stepping off the aircraft to meeting us in the arrivals hall.',
+          bullets: ['Follow the signs for Immigration, with your passport and e-Visa approval to hand.', 'Collect your luggage and go through Customs.', 'Step into the arrivals area, where your host or our representative will be waiting.'],
+          note: 'Exact meeting point and the arrival contact number: details coming soon.' },
+        { id: 'ar-hotel', title: 'Settling into your first hotel', status: 'published', summary: 'Your transfer brings you straight to The LaLiT New Delhi (16–19 March).',
+          bullets: ['Take time to rest, hydrate and adjust to India Standard Time before the welcome gathering.', 'Tips for porters bringing luggage to your room are not included.'] },
+        { id: 'ar-delays', title: 'If your flight or luggage is delayed', status: 'published', summary: 'Simple steps so we can adjust your transfer.',
+          bullets: ['If your flight changes before you board, message your hosts as soon as you can.', 'If a bag doesn’t arrive, report it at the airline desk in baggage claim before leaving, and keep the reference slip.'] }
+      ] }
+  ],
+
+  /* Books & films, shown in Discover India */
+  reading: [
+    { type: 'Book', title: 'City of Djinns', creator: 'William Dalrymple', note: 'A year in Delhi, through its history, monuments and people.' },
+    { type: 'Book', title: 'The Last Mughal', creator: 'William Dalrymple', note: 'The final days of the Mughal court in 1857 Delhi.' },
+    { type: 'Book', title: 'A Suitable Boy', creator: 'Vikram Seth', note: 'A sweeping family novel set in 1950s North India.' },
+    { type: 'Film', title: 'Monsoon Wedding', creator: 'Mira Nair, 2001', note: 'A big family wedding in contemporary Delhi.' },
+    { type: 'Film', title: 'Jodhaa Akbar', creator: 'Ashutosh Gowariker, 2008', note: 'The Mughal emperor Akbar and his Rajput queen, partly filmed at Amer Fort.' },
+    { type: 'Film', title: 'The Best Exotic Marigold Hotel', creator: 'John Madden, 2011', note: 'A light-hearted story of British retirees starting over in Jaipur.' }
+  ],
+
+  /* Each day: photos = {stop index: PHOTOS key}; mood = Calm (C) / Intense (I) per stop, '' for meals,
+     check-ins and check-outs; sense = [crowds, sound, physical energy, note], 1 calm to 5 intense. */
+  days: [
+    { n: 1, photos: {}, mood: ['C', 'C', ''], sense: [2, 2, 1, 'A soft landing. The airport can be busy; after that, quiet hotel time and a relaxed welcome.'], city: 'Delhi', cityKey: 'delhi', title: 'Entry into the Corridor', focus: 'Arrival, rest and welcome', pace: 'Gentle', tags: ['Arrival'],
+      mealsIn: 'None — welcome support and meet-and-greet', mealsOwn: 'Meals at leisure', stay: 'The LaLiT New Delhi',
+      stops: [
+        ['Arrive in Delhi', 'A soft landing: settle in, rest and begin at an easy pace.'],
+        ['Meet & greet with your hosts', 'Meet your hosts and fellow travellers and talk through the journey ahead. You’ll receive your Field Guide, a curated arrival kit — and a surprise gift.'],
+        ['Check in at The LaLiT', 'Your base in the heart of the capital for the first chapter of the Corridor.']] },
+    { n: 2, photos: {}, mood: ['', 'I', 'I', 'I', '', 'C', 'C'], sense: [5, 5, 4, 'Old Delhi is crowded and loud, with narrow lanes, rickshaws and the spice market. Lunch and the gurudwara give calmer pauses.'], city: 'Delhi', cityKey: 'delhi', title: 'Old Delhi, Faith & Food', focus: 'Old Delhi, spices, sacred spaces and market life', pace: 'Full cultural day', tags: ['Heritage'],
+      mealsIn: 'Breakfast, lunch', mealsOwn: 'Dinner at Dilli Haat', stay: 'The LaLiT New Delhi',
+      stops: [
+        ['Early breakfast at the hotel', 'An early start before entering one of Delhi’s most historic quarters.'],
+        ['Old Delhi heritage walk', 'Walk and ride through Chandni Chowk with a guide: narrow lanes, trading houses, temples, food stalls and rickshaws.'],
+        ['Jama Masjid', 'Inside one of Delhi’s great Mughal mosques: scale, symmetry, courtyard life and sacred architecture.'],
+        ['Khari Baoli spice market', 'Asia’s largest spice market in scent, colour and texture — paired with jewellery shopping in the same market.'],
+        ['Welcome lunch at the Spice Route', 'A hosted lunch in a richly detailed setting inspired by the historic spice trail.'],
+        ['Bangla Sahib Gurudwara', 'One of Delhi’s most moving sacred spaces: prayer, water, service and community.'],
+        ['Evening at Dilli Haat', 'Crafts, textiles and regional food stalls at your own pace — food from all over India in one place. Dinner is at your own expense.']] },
+    { n: 3, photos: {}, mood: ['', 'C', 'C', 'C', 'C', 'I', ''], sense: [3, 2, 3, 'Spacious garden tombs and an open-air art walk. Qutub Minar and India Gate can be busier in the evening.'], city: 'Delhi', cityKey: 'delhi', title: 'History, Art & the Contemporary City', focus: 'Mughal architecture, public art, modern Delhi and regional food', pace: 'Balanced cultural day', tags: ['Heritage'],
+      mealsIn: 'Breakfast, dinner', mealsOwn: 'Lunch at Khan Market', stay: 'The LaLiT New Delhi',
+      stops: [
+        ['Breakfast at the hotel', 'Before a day moving from Mughal architecture to present-day Delhi.'],
+        ['Humayun’s Tomb', 'One of Delhi’s most elegant garden tombs — an introduction to the Mughal design language you’ll meet again in Agra.'],
+        ['Lodhi Art District walk', 'A guided walk through Delhi’s open-air public art district.'],
+        ['Khan Market, at your own pace', 'Lunch, cafés, bookshops and boutiques. A lighter moment in the day.'],
+        ['Qutub Minar evening visit', 'Stone, arches, inscriptions and ruins as the light shifts — an earlier chapter of Delhi.'],
+        ['India Gate & Rashtrapati Bhavan', 'A gentle evening stroll or drive through Delhi’s grand civic landscape, depending on timing.'],
+        ['Regional dinner: North East Indian', 'At New Sikkim House or similar.']] },
+    { n: 4, photos: {}, mood: ['', 'I', '', 'C', '', 'C', 'C'], sense: [3, 2, 2, 'Akshardham draws many visitors, then a long road journey and a relaxed evening in a local home.'], city: 'Delhi → Agra', cityKey: 'agra', title: 'Temple, Road & Home', focus: 'Spiritual architecture, a road journey and local hospitality', pace: 'Travel day with cultural stops', tags: ['Travel day'],
+      mealsIn: 'Breakfast, dinner', mealsOwn: 'Lunch', stay: 'ITC Mughal, Agra',
+      stops: [
+        ['Early breakfast', 'An early start before the road turns towards Agra.'],
+        ['Akshardham Temple', 'A modern temple complex known for carved detail, scale and storytelling.'],
+        ['South Indian lunch', 'Dosas, chutneys and filter coffee before leaving Delhi.'],
+        ['Drive to Agra', 'By private vehicle, approximately 4 to 5 hours depending on traffic and road conditions.'],
+        ['Check in at ITC Mughal', 'Your luxury hotel in Agra.'],
+        ['Saree draping experience', 'Receive a saree as a keepsake from Curated Corridors and learn to drape it with a local expert — finished with bindis, bangles and the stories behind them.'],
+        ['Local-home cooking experience', 'A relaxed cooking demonstration and dinner in a local home: Agra beyond the monument.']] },
+    { n: 5, photos: {}, mood: ['I', '', 'C', 'C', ''], sense: [4, 3, 4, 'An early start. The Taj gets busier as the morning goes on; the workshop and village visits later are quieter.'], city: 'Agra', cityKey: 'agra', title: 'Marble, Memory & Making', focus: 'Taj Mahal, marble craft, village life and Mughlai food', pace: 'Early start, full cultural day', tags: ['Heritage', 'Craft'],
+      mealsIn: 'Breakfast, dinner', mealsOwn: 'Lunch', stay: 'ITC Mughal, Agra',
+      stops: [
+        ['Taj Mahal at sunrise', 'A guided visit in early morning light, through history, design and detail.'],
+        ['Back to the hotel', 'Breakfast and time to refresh after the sunrise visit.'],
+        ['Pietra dura stone inlay', 'A private family-run marble inlay workshop: watch artisans cut and set stone by hand.'],
+        ['Kachhpura village walk & henna', 'A quieter side of Agra, followed by a traditional henna experience.'],
+        ['Mughlai dinner', 'At Peshawari, ITC Mughal, or similar.']] },
+    { n: 6, photos: {}, mood: ['C', 'C', 'C', '', '', 'C'], sense: [2, 2, 3, 'A gentle yoga start and a long drive, with steps at the stepwell. The evening is free.'], city: 'Agra → Jaipur', cityKey: 'jaipur', title: 'Yoga, Stepwell & Rajasthan', focus: 'Yoga, a stepwell, the road journey and arrival in Rajasthan', pace: 'Travel day with a slower evening', tags: ['Travel day', 'Free time'],
+      mealsIn: 'Breakfast, lunch', mealsOwn: 'Dinner', stay: 'Khas Bagh, Jaipur',
+      stops: [
+        ['Yoga session', 'A gentle session with an experienced instructor, followed by breakfast.'],
+        ['Drive towards Jaipur', 'From Mughal Agra into Rajasthan’s fort and craft landscape.'],
+        ['Abhaneri stepwell', 'Chand Baori, one of Rajasthan’s most striking stepwells.'],
+        ['Lunch near Abhaneri', 'Before continuing to Jaipur.'],
+        ['Check in at Khas Bagh', 'A heritage boutique property in Jaipur.'],
+        ['Free evening', 'Rest, enjoy the property or book spa time if available. Dinner is at leisure.']] },
+    { n: 7, photos: {}, mood: ['', 'I', 'C', 'C', ''], sense: [2, 4, 3, 'A private celebration, so no public crowds, but music, colour and a DJ make it lively. Step back whenever you like.'], city: 'Jaipur', cityKey: 'jaipur', title: 'A Private Royal Holi Celebration', focus: 'An exclusive private Holi celebration at Khas Bagh', pace: 'Relaxed, immersive festive experience', tags: ['Festive', 'Craft'],
+      mealsIn: 'Lunch', mealsOwn: 'Dinner', stay: 'Khas Bagh, Jaipur',
+      stops: [
+        ['Breakfast at Khas Bagh', 'A leisurely start in the property’s serene surroundings.'],
+        ['Private Holi celebration', 'A traditional elephant welcome, then into white kurtas arranged for the day. Colours, water guns, folk performances, a DJ and lunch amid the festivities. Holi outfits and preparation kits are provided.'],
+        ['Relax & unwind', 'Time to freshen up and rest after the celebrations.'],
+        ['Block printing experience', 'A relaxed workshop at Khas Bagh — create your own hand-printed keepsake.'],
+        ['Dinner at leisure', 'Dine at Khas Bagh or explore Jaipur at your own pace. At your own expense.']] },
+    { n: 8, photos: {}, mood: ['', 'I', 'I', '', 'I', 'I', 'C'], sense: [4, 4, 4, 'Fort ramps and steps, a hands-on elephant experience and busy bazaars. The evening is free.'], city: 'Jaipur', cityKey: 'jaipur', title: 'Bazaars, Palaces & Elephants', focus: 'Amber Fort, an elephant care experience and Jaipur’s bazaars', pace: 'Full cultural day', tags: ['Heritage', 'Free time'],
+      mealsIn: 'Breakfast, lunch', mealsOwn: 'Dinner', stay: 'Khas Bagh, Jaipur',
+      stops: [
+        ['Early breakfast', 'Before a day of colour, craft and courtly culture.'],
+        ['Amber Fort guided tour', 'Gateways, courtyards, mirrored halls and hillside views.'],
+        ['Elefantastic experience', 'One focused, structured elephant care encounter.'],
+        ['Lunch at a modern Indian café', 'A relaxed vegetarian lunch at a local favourite.'],
+        ['Hawa Mahal photo stop', 'Jaipur’s famous façade of windows and screens.'],
+        ['Bapu & Johri Bazaars', 'A guided stroll past textiles, jewellery, embroidered juttis and local treasures.'],
+        ['Free evening', 'Rest, explore nearby or follow a recommendation from your hosts.']] },
+    { n: 9, photos: {}, mood: ['', 'C', 'C', '', '', 'C', ''], sense: [1, 1, 2, 'A road journey into the countryside, then stillness at the fort. Expect terraces and steps.'], city: 'Jaipur → Tijara', cityKey: 'tijara', title: 'Colour, Countryside & Fort Stay', focus: 'A last look at Jaipur, countryside travel and fort atmosphere', pace: 'Travel day with a slower evening', tags: ['Travel day', 'Heritage'],
+      mealsIn: 'Breakfast, dinner', mealsOwn: 'Lunch', stay: 'Tijara Fort Palace',
+      stops: [
+        ['Early breakfast & check-out', 'Before leaving Jaipur.'],
+        ['Patrika Gate photo stop', 'Painted arches and colour — a vivid farewell to Jaipur.'],
+        ['Drive to Tijara', 'By private vehicle, approximately 4 hours depending on road conditions.'],
+        ['Lunch en route', 'The venue may be adjusted for timing and availability.'],
+        ['Check in at Tijara Fort Palace', 'A restored heritage fort. The pace begins to soften here.'],
+        ['Fort walk & sunset', 'Corridors, terraces, courtyards and views — the quietest chapter of the Corridor. Spa time or open time, depending on availability.'],
+        ['Dinner at The Khajur Mahal', 'A buffet of regional dishes at the fort.']] },
+    { n: 10, photos: {}, mood: ['', 'C', '', '', 'C', ''], sense: [1, 2, 1, 'An easy travel day with a family lunch and an open evening.'], city: 'Tijara → Delhi', cityKey: 'delhi', title: 'Return to the Capital', focus: 'The return journey, comfort and an open evening', pace: 'Easy travel day', tags: ['Travel day', 'Free time', 'Optional'],
+      mealsIn: 'Breakfast, lunch', mealsOwn: 'Dinner and optional cocktails', stay: 'Novotel New Delhi Aerocity',
+      stops: [
+        ['Breakfast & check-out', 'A slow start before leaving the fort.'],
+        ['Drive back towards Delhi', 'An easy return day after the Tijara pause.'],
+        ['Family-style hosted lunch', 'Lunch hosted by Akhtari Begum, the hosts’ mother, at the family home in Gurgaon.'],
+        ['Check in at Aerocity', 'Chosen for comfort and an easy departure.'],
+        ['Open evening', 'Rest, revisit a favourite spot, or enjoy a café or light shopping.'],
+        ['Optional: dinner & cocktails', 'An optional outing with your hosts to one of Delhi’s design-led cocktail bars.']] },
+    { n: 11, photos: {}, mood: ['', 'C', '', 'I', 'C'], sense: [3, 3, 3, 'A calm museum visit and lunch. Connaught Place and Janpath are busier.'], city: 'Delhi', cityKey: 'delhi', title: 'Craft, Farewell & Final Reflections', focus: 'Crafts museum, farewell lunch and a final exploration', pace: 'Balanced final day', tags: ['Craft', 'Free time', 'Optional'],
+      mealsIn: 'Breakfast, farewell lunch', mealsOwn: 'Dinner', stay: 'Novotel New Delhi Aerocity',
+      stops: [
+        ['Breakfast at the hotel', 'Your final full day begins.'],
+        ['National Crafts Museum', 'A closing look at material culture and living traditions.'],
+        ['Farewell lunch at Cafe Lota', 'Pahadi cuisine, in the museum’s grounds.'],
+        ['Connaught Place & Janpath', 'Browse, walk or pick up final pieces.'],
+        ['Free evening or optional outing', 'Rest and pack, or join your hosts for an outing in Gurgaon.']] },
+    { n: 12, photos: {}, mood: ['', '', 'C', ''], sense: [1, 1, 1, 'Breakfast, check-out and your airport transfer.'], city: 'Delhi', cityKey: 'delhi', title: 'Departure or Extension', focus: 'Departure and onward travel', pace: 'Gentle', tags: ['Departure', 'Optional'],
+      mealsIn: 'Breakfast', mealsOwn: '—', stay: 'Not applicable unless extending',
+      stops: [
+        ['Breakfast at the hotel', 'Before check-out.'],
+        ['Check-out', 'According to your flight schedule.'],
+        ['Airport transfer', 'To the airport for your flight home or onward.'],
+        ['Optional extension', 'Extra time in India can be arranged separately with your hosts.']] }
+  ],
+
+  /* On-Trip practical notes per day (shown from 15 March). null = coming soon. */
+  dayOps: {
+    1: { meet: null, wear: null, carry: null, reminders: null }
+  },
+
+  hotels: [
+    { from: '2027-03-16', to: '2027-03-19', dates: '16–19 March', city: 'Delhi', cityKey: 'delhi', name: 'The LaLiT New Delhi', intro: 'Your base in the heart of the capital for the first chapter of the Corridor.', contact: null, dining: null, laundry: null, amenities: null },
+    { from: '2027-03-19', to: '2027-03-21', dates: '19–21 March', city: 'Agra', cityKey: 'agra', name: 'ITC Mughal', intro: 'Your luxury hotel in Agra.', contact: null, dining: null, laundry: null, amenities: null },
+    { from: '2027-03-21', to: '2027-03-24', dates: '21–24 March', city: 'Jaipur', cityKey: 'jaipur', name: 'Khas Bagh', intro: 'A heritage boutique property — and home to our private Holi celebration.', contact: null, dining: null, laundry: null, amenities: null },
+    { from: '2027-03-24', to: '2027-03-25', dates: '24–25 March', city: 'Tijara', cityKey: 'tijara', name: 'Tijara Fort Palace', intro: 'A restored heritage fort: the quietest chapter of the journey.', contact: null, dining: null, laundry: null, amenities: null },
+    { from: '2027-03-25', to: '2027-03-27', dates: '25–27 March', city: 'Delhi', cityKey: 'delhi', name: 'Novotel New Delhi Aerocity', intro: 'Near the airport, chosen for comfort and an easy departure.', contact: null, dining: null, laundry: null, amenities: null }
+  ],
+
+  exploreNotes: [
+    'Your hosts will recommend restaurants for meals that aren’t included — and may join you.',
+    'Independent dining and exploration are welcome.',
+    'Shopping recommendations come from Curated Corridors and Eastbound. Independent shopping is welcome.'
+  ],
+  explore: [
+    { city: 'Delhi', cityKey: 'delhi', onRoute: ['Dilli Haat (crafts and regional food)', 'Khan Market (cafés, bookshops, boutiques)', 'Connaught Place & Janpath'] },
+    { city: 'Agra', cityKey: 'agra', onRoute: ['Kachhpura village', 'Pietra dura workshop'] },
+    { city: 'Jaipur', cityKey: 'jaipur', onRoute: ['Bapu & Johri Bazaars', 'Hawa Mahal', 'Patrika Gate'] },
+    { city: 'Tijara', cityKey: 'tijara', onRoute: ['The fort’s terraces and courtyards'] }
+  ],
+
+  contacts: [
+    { role: 'Host', name: 'Yasmin Hussain', phone: '+1 647 332 1603', tel: '+16473321603', email: 'yasmin.hussain@traveledge.com' },
+    { role: 'Host', name: 'Shaheen Hussain', phone: null, tel: null, email: null },
+    { role: 'Local travel partner', name: 'Eastbound support', phone: null, tel: null, email: null },
+    { role: 'Airport transfers', name: 'Arranged for you', note: 'Yasmin, Shaheen or a designated representative will receive you at the airport.', phone: null, tel: null, email: null },
+    { role: 'Hotels', name: 'Hotel front desks', note: 'See Hotels for each property.', phone: null, tel: null, email: null }
+  ],
+
+  post: [
+    { id: 'album',    title: 'Shared photo album',  link: 'photoAlbum' },
+    { id: 'feedback', title: 'Tell us how it felt', link: 'feedbackForm' },
+    { id: 'memories', title: 'Favourite memories',  link: null },
+    { id: 'reading',  title: 'Cultural resources',  link: null },
+    { id: 'next',     title: 'Future journeys',     link: 'futureJourneys' },
+    { id: 'connect',  title: 'Stay connected',      link: null }
+  ]
+};
+
+/* City banners on the itinerary (images from the Digital Museum Guide). */
+const CITY = {
+  delhi:  { name: 'Delhi',  kicker: 'City of many cities',  era: '1200s · Sultanate Delhi', photo: 'city_delhi' },
+  agra:   { name: 'Agra',   kicker: 'City of marble',       era: '1600s · Mughal courts',   photo: 'city_agra' },
+  jaipur: { name: 'Jaipur', kicker: 'The terracotta city',  era: '1727 · Jaipur founded',   photo: 'city_jaipur' },
+  tijara: { name: 'Tijara', kicker: 'One hill, no crowds',  era: 'A fort palace in the Aravallis', photo: 'city_tijara' }
+};
+/* Shown on any day where crowds, sound or energy reach 4 or 5. */
+const OVERWHELM_TEXT = 'Feeling overwhelmed? Ask the hosts for an alternative before the journey.';
+
+/* ---------------------------- helpers ---------------------------- */
+const IST = 330 * 60000;
+const DAY_MS = 86400000;
+const MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+const DOWS = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+const DOWS_LONG = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const SENSE_WORDS = { 1: 'Very calm', 2: 'Gentle', 3: 'Moderate', 4: 'Lively', 5: 'Intense' };
+const KEY_CHECKS = 'cc-regal-2027-checks';
+const KEY_PACK = 'cc-regal-2027-packing';
+const KEY_SEEN = 'cc-regal-2027-seen-ann';
+
+function istDayIndex(ms) { return Math.floor((ms + IST) / DAY_MS); }
+function dayIndexOfDate(iso) { const p = iso.split('-').map(Number); return Math.floor(Date.UTC(p[0], p[1] - 1, p[2]) / DAY_MS); }
+function dateFromIndex(idx) { return new Date(idx * DAY_MS); }
+function prettyDate(iso) { const d = dateFromIndex(dayIndexOfDate(iso)); return d.getUTCDate() + ' ' + MONTHS[d.getUTCMonth()].slice(0, 3); }
+function resolveStatus(item, now) {
+  if (!item) return 'hidden';
+  if (item.status === 'scheduled') return now >= Date.parse(item.releaseAt) ? 'published' : (item.before || 'coming-soon');
+  return item.status || 'published';
+}
+function visible(item, now) { const s = resolveStatus(item, now); return s !== 'hidden' && s !== 'archived'; }
+function soon(v) { return v == null || v === '' ? 'Details coming soon' : v; }
+function load(key) { try { return JSON.parse(window.localStorage.getItem(key) || '{}') || {}; } catch (e) { return {}; } }
+function save(key, v) { try { window.localStorage.setItem(key, JSON.stringify(v)); } catch (e) {} }
+
+class Component extends DCLogic {
+  constructor(...args) {
+    super(...args);
+    this.state = Object.assign({}, this.state || {}, {
+      tab: 'home', sel: null, annOpen: false, helpOpen: false, searchOpen: false, folder: null,
+      query: '', checks: {}, pack: {}, seenAnn: '', intro: true, sub: 'today'
+    });
+  }
+
+  componentDidMount() {
+    let seen = '', intro = this.props.showIntro !== false;
+    try { seen = window.localStorage.getItem(KEY_SEEN) || ''; } catch (e) {}
+    try { if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) intro = false; } catch (e) {}
+    this.setState({ checks: load(KEY_CHECKS), pack: load(KEY_PACK), seenAnn: seen, intro: intro });
+    if (intro) this._introTimer = setTimeout(() => this.setState({ intro: false }), 4000);
+    this._tick = setInterval(() => this.forceUpdate(), 60000);
+  }
+  componentWillUnmount() { clearInterval(this._tick); clearTimeout(this._introTimer); }
+
+  now() {
+    const p = (this.props.previewDate || '').trim();
+    if (p) {
+      const iso = p.length <= 10 ? p + 'T09:00:00+05:30' : (p.indexOf('+') > 0 || p.endsWith('Z') ? p : p + ':00+05:30');
+      const t = Date.parse(iso);
+      if (!isNaN(t)) return t;
+    }
+    return Date.now();
+  }
+
+  scrollTop() { try { window.scrollTo(0, 0); } catch (e) {} }
+  go(tab, extra) { this.setState(Object.assign({ tab: tab, helpOpen: false, searchOpen: false }, extra || {}), () => this.scrollTop()); }
+  scrollToId(id) { setTimeout(() => { try { const el = document.getElementById(id); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) {} }, 80); }
+
+  renderVals() {
+    const now = this.now();
+    const st = this.state;
+    const previewOn = !!this.props.editorPreview;
+    const RS = (item) => (previewOn && item && item.status !== 'hidden' && item.status !== 'archived' ? 'published' : resolveStatus(item, now));
+    const L = PORTAL.links;
+    const todayIdx = istDayIndex(now);
+    const startIdx = dayIndexOfDate(PORTAL.journey.start);
+    const dayNo = todayIdx - startIdx + 1;
+    const phase = dayNo < 1 ? 'before' : (dayNo <= PORTAL.journey.days ? 'during' : 'after');
+    const onTripStatus = RS(PORTAL.sections.onTrip);
+    const onTripOpen = onTripStatus === 'published';
+    const onTripVisible = onTripStatus !== 'hidden' && onTripStatus !== 'archived';
+    const postVisible = RS(PORTAL.sections.postTrip) === 'published';
+    const itinOpen = RS(PORTAL.sections.itinerary) === 'published';
+    const linkObj = (key, label) => { const u = key ? L[key] : null; return { url: u || '', ready: !!u, missing: !u, label: label || '' }; };
+
+    /* ---- days ---- */
+    const days = PORTAL.days.map((d, i) => {
+      const idx = startIdx + i;
+      const dt = dateFromIndex(idx);
+      const ops = PORTAL.dayOps[d.n] || {};
+      return Object.assign({}, d, {
+        i: i, n2: (d.n < 10 ? '0' : '') + d.n,
+        dnum: dt.getUTCDate(), dow: DOWS[dt.getUTCDay()],
+        dateLong: DOWS_LONG[dt.getUTCDay()] + ' ' + dt.getUTCDate() + ' ' + MONTHS[dt.getUTCMonth()],
+        cityCls: 'c-' + d.cityKey, isToday: idx === todayIdx,
+        ops: { meet: soon(ops.meet), wear: soon(ops.wear), carry: soon(ops.carry), reminders: soon(ops.reminders) },
+        keyMoments: d.stops.filter((s) => !/breakfast|check-out|check in/i.test(s[0])).slice(0, 3).map((s) => s[0]).join(' · '),
+        tagList: [{ label: d.pace, cls: 'tag-pace' }].concat(d.tags.map((t) => ({ label: t, cls: t === 'Festive' ? 'tag-festive' : '' }))),
+        stopList: d.stops.map((s, k) => { const img = d.photos && d.photos[k] ? PHOTOS[d.photos[k]] : null; const md = (d.mood || [])[k] || ''; return { no: (k + 1 < 10 ? '0' : '') + (k + 1), t: s[0], d: s[1], isCalm: md === 'C', isIntense: md === 'I', img: img || { url: '', alt: '', artist: '', license: '' }, hasImg: !!img, noImg: !img }; }),
+        senseRows: [['Crowds', 0], ['Sound', 1], ['Physical energy', 2]].map((x) => { const v = d.sense[x[1]]; return { label: x[0], text: v + '/5 \u00b7 ' + SENSE_WORDS[v], cls: v >= 4 ? 'is-high' : '', aria: x[0] + ': ' + v + ' out of 5, ' + SENSE_WORDS[v], segs: [1, 2, 3, 4, 5].map((n) => (n <= v ? 'on' : '')) }; }),
+        senseNote: d.sense[3],
+        senseIntense: d.sense.slice(0, 3).some((v) => v >= 4),
+        cityInfo: Object.assign({}, CITY[d.cityKey], { url: (PHOTOS[CITY[d.cityKey].photo] || {}).url || '', alt: (PHOTOS[CITY[d.cityKey].photo] || {}).alt || '' })
+      });
+    });
+    let selIdx = st.sel;
+    if (selIdx == null) selIdx = phase === 'during' ? dayNo - 1 : 0;
+    const sRow = (r) => ({ crowds: r[0], sound: r[1], energy: r[2] });
+    const selDay = Object.assign({}, days[selIdx], { sR: sRow(days[selIdx].senseRows), showOps: onTripOpen, opsTitle: days[selIdx].isToday ? 'Today at a glance' : 'Practical notes' });
+    const daysOut = days.map((d) => Object.assign({}, d, {
+      isSel: d.i === selIdx,
+      tabCls: [d.i === selIdx ? 'is-sel' : '', d.isToday ? 'is-today' : '', phase !== 'before' && startIdx + d.i < todayIdx ? 'is-past' : ''].join(' '),
+      aria: 'Day ' + d.n + ', ' + d.dateLong + ', ' + d.city + (d.isToday ? ', today' : ''),
+      pick: () => this.setState({ sel: d.i })
+    }));
+    const todayDay = phase === 'during' ? days[dayNo - 1] : days[0];
+
+    /* ---- countdown ---- */
+    let countNum, countLabel, countSub;
+    if (phase === 'before') { const n = startIdx - todayIdx; countNum = String(n); countLabel = n === 1 ? 'Day to go' : 'Days to go'; countSub = ''; }
+    else if (phase === 'during') { countNum = String(dayNo); countLabel = 'Day of 12'; countSub = 'Today in ' + todayDay.city.split(' ').pop(); }
+    else { countNum = '12'; countLabel = 'Days together'; countSub = 'Welcome home'; }
+    const countAria = countNum + ' ' + countLabel;
+
+    /* ---- announcements ---- */
+    const anns = PORTAL.announcements.filter((a) => visible(a, now)).sort((a, b) => (a.date < b.date ? 1 : -1))
+      .map((a) => Object.assign({}, a, { dateLabel: prettyDate(a.date), kicker: a.kicker || prettyDate(a.date) }));
+    const latest = anns[0] || { title: '', dateLabel: '', kicker: '', id: '' };
+
+    /* ---- folders ---- */
+    const vf = PORTAL.folders.filter((f) => visible(f, now));
+    const openIds = vf.filter((f) => RS(f) === 'published').map((f) => f.id);
+    const activeId = openIds.indexOf(st.folder) >= 0 ? st.folder : (openIds[0] || null);
+    const folders = vf.map((f, i) => {
+      const isOpen = RS(f) === 'published';
+      const statusText = isOpen ? 'Open' : 'Locked';
+      return Object.assign({}, f, {
+        isOpen: isOpen, isClosed: !isOpen, statusText: statusText,
+        goText: f.id === activeId ? 'Shown below' : 'Open folder',
+        cls: f.cls + (f.id === activeId ? ' is-active' : '') + (i === vf.length - 1 ? ' folder-last' : ''),
+        open: () => { this.setState({ folder: f.id }); this.scrollToId('folder-content'); }
+      });
+    });
+    const af = vf.find((f) => f.id === activeId);
+    const shapeModule = (m) => Object.assign({}, m, {
+      isSoon: m.status === 'coming-soon', cls: m.status === 'coming-soon' ? 'mod-soon' : '',
+      summary: m.summary || '', paras: m.paras || [], bullets: m.bullets || [], hasBullets: !!(m.bullets && m.bullets.length),
+      note: m.note || '', links: m.links || [],
+      action: m.action ? linkObj(m.action.link, m.action.label) : { ready: false, missing: false, url: '', label: '' }
+    });
+    const openFolder = af ? Object.assign({}, af, {
+      hasReading: af.extras.indexOf('reading') >= 0, listCls: af.extras.indexOf('steps') >= 0 ? 'steps' : '',
+      footNote: af.footNote || '',
+      modules: af.modules.filter((m) => visible(m, now)).map(shapeModule).map((m, k) => { const isStep = af.extras.indexOf('steps') >= 0; const box = isStep && m.isSoon; return Object.assign(m, { when: m.when || '', heading: isStep ? (m.heading || '') : '', stepNo: isStep ? String(k + 1) : '', soonBox: box, asDetails: !box }); })
+    }) : { hasReading: false, listCls: '', footNote: '', modules: [], label: '', intro: '' };
+    const getReadyOpen = openIds.indexOf('getReady') >= 0;
+
+    /* ---- hotels, contacts, help ---- */
+    const hotels = PORTAL.hotels.map((h) => {
+      const a = dayIndexOfDate(h.from), b = dayIndexOfDate(h.to);
+      return Object.assign({}, h, { cityCls: 'c-' + h.cityKey, isNow: todayIdx >= a && todayIdx < b,
+        contact: soon(h.contact), dining: soon(h.dining), laundry: soon(h.laundry), amenities: soon(h.amenities) });
+    });
+    const contacts = PORTAL.contacts.map((c) => Object.assign({}, c, { pending: !c.tel && !c.email && !c.note }));
+    const host = PORTAL.contacts[0];
+    /* Call option appears once On-Trip opens */
+    const helpOptions = (onTripOpen ? [{ title: 'Call your hosts', sub: host.name + ' · ' + host.phone, url: 'tel:' + host.tel, target: '_self', mark: '☎', isCall: true }] : []).concat([
+      { title: 'WhatsApp Group Chat', sub: L.whatsappGroup ? 'Join the group for updates' : 'Link coming soon', url: L.whatsappGroup || '', target: '_blank', mark: 'W', isChat: true },
+      { title: 'Questions & special requests', sub: 'Email at ' + L.generalEmail, url: L.generalEmail ? 'mailto:' + L.generalEmail : '', target: '_self', mark: '@', isMail: true }
+    ]).map((h) => Object.assign({ isCall: false, isChat: false, isForm: false, isMail: false }, h, { noUrl: !h.url }));
+
+    /* ---- search: released content only ---- */
+    const goDay = (i) => () => this.go('itin', { sel: i, query: '' });
+    const goFolder = (fid, anchor) => () => { this.go('pre', { folder: fid, query: '' }); this.scrollToId(anchor || 'folder-content'); };
+    const index = [];
+    vf.filter((f) => RS(f) === 'published').forEach((f) => {
+      index.push({ where: 'Pre-Trip', title: f.label, kw: f.desc + ' ' + f.intro, go: goFolder(f.id) });
+      f.modules.filter((m) => visible(m, now) && m.status !== 'coming-soon').forEach((m) => index.push({ where: f.label, title: m.heading || m.title,
+        kw: [m.summary, (m.paras || []).join(' '), (m.bullets || []).join(' '), m.note].join(' ') + (m.id === 'gr-visa' ? ' evisa visa passport documents' : '') + (m.id === 'gr-flights' ? ' flight plane airport pickup transfer arrive' : '') + (f.id === 'packSmart' ? ' packing pack clothes luggage suitcase' : ''),
+        go: goFolder(f.id, 'f-guides') }));
+      if (f.extras.indexOf('reading') >= 0) index.push({ where: f.label, title: 'Books & films', kw: 'books films movies reading watch ' + PORTAL.reading.map((x) => x.title).join(' '), go: goFolder(f.id, 'f-reading') });
+    });
+    if (itinOpen) days.forEach((d) => index.push({ where: 'Itinerary · Day ' + d.n + ' · ' + d.dnum + ' Mar', title: d.city + ': ' + d.title,
+      kw: d.focus + ' ' + d.stay + ' ' + d.stops.map((s) => s[0] + ' ' + s[1]).join(' ') + (d.n === 7 ? ' holi colours colors festival' : '') + (d.n === 5 ? ' taj' : ''), go: goDay(d.i) }));
+    index.push({ where: 'Help', title: 'Contact your hosts', kw: 'help contact phone call email whatsapp host yasmin shaheen emergency', go: () => this.setState({ searchOpen: false, helpOpen: true, query: '' }) });
+    if (onTripOpen) {
+      hotels.forEach((h) => index.push({ where: 'On-Trip · Hotels', title: h.name + ' · ' + h.dates, kw: 'hotel stay room ' + h.city, go: () => this.go('on', { sub: 'hotels', query: '' }) }));
+      index.push({ where: 'On-Trip · Contacts', title: 'Emergency contacts', kw: 'emergency 112 police ambulance contacts eastbound', go: () => this.go('on', { sub: 'contacts', query: '' }) });
+      index.push({ where: 'On-Trip · Explore', title: 'Restaurants, shopping & exploring', kw: 'restaurant food eat cafe shopping shop market museum wellness spa transport', go: () => this.go('on', { sub: 'explore', query: '' }) });
+    }
+    const q = (st.query || '').trim().toLowerCase();
+    let results = [];
+    if (q) {
+      const words = q.split(/\s+/);
+      results = index.map((it) => {
+        const hay = (it.title + ' ' + it.kw).toLowerCase();
+        const score = words.reduce((acc, w) => acc + (hay.indexOf(w) >= 0 ? 1 : 0) + (it.title.toLowerCase().indexOf(w) >= 0 ? 1 : 0), 0);
+        return { it: it, score: score, all: words.every((w) => hay.indexOf(w) >= 0) };
+      }).filter((r) => r.all).sort((a, b) => b.score - a.score).slice(0, 12).map((r) => r.it);
+    }
+    const suggestions = ['e-Visa', 'Flights', 'Insurance', 'Holi', 'Shoes'].map((s) => ({ label: s, pick: () => this.setState({ query: s }) }));
+
+    /* ---- on-trip ---- */
+    const sub = { today: st.sub === 'today', hotels: st.sub === 'hotels', explore: st.sub === 'explore', contacts: st.sub === 'contacts' };
+    const subtabs = [['today', 'Today'], ['hotels', 'Hotels'], ['explore', 'Explore'], ['contacts', 'Contacts']].map((t) => ({
+      label: t[1], on: st.sub === t[0], cls: st.sub === t[0] ? 'is-sel' : '', pick: () => this.setState({ sub: t[0] }) }));
+    const planDay = phase === 'during' ? days[dayNo - 1] : (phase === 'before' ? days[0] : days[days.length - 1]);
+    const planLabel = phase === 'during' ? 'Today · Day ' + dayNo + ' of 12' : (phase === 'before' ? 'Starts tomorrow · Day 1' : 'Final day');
+
+    const postItems = PORTAL.post.map((p) => { const u = p.link ? L[p.link] : null; return Object.assign({}, p, { url: u || '', noUrl: !u }); });
+
+    const tab = st.tab === 'on' && !onTripVisible ? 'home' : (st.tab === 'post' && !postVisible ? 'home' : st.tab);
+    const navCls = (t) => (tab === t ? 'is-on' : '');
+    const curOf = (t) => (tab === t ? 'page' : 'false');
+
+    return {
+      welcome: PORTAL.welcome,
+      previewOn: previewOn, overwhelmText: OVERWHELM_TEXT,
+      homePhoto: PHOTOS[PORTAL.homePhoto.photo] || { url: '', alt: '' },
+      isHome: tab === 'home', isPre: tab === 'pre', isItin: tab === 'itin', isOnTrip: tab === 'on', isPost: tab === 'post',
+      isDuring: phase === 'during', isAfter: phase === 'after', showPrep: phase === 'before' && getReadyOpen,
+      nav: { home: navCls('home'), pre: navCls('pre'), itin: navCls('itin'), on: navCls('on'), post: navCls('post') },
+      cur: { home: curOf('home'), pre: curOf('pre'), itin: curOf('itin'), on: curOf('on'), post: curOf('post') },
+      onTripLocked: !onTripOpen, onTripOpen: onTripOpen, itinOpen: itinOpen, itinLocked: !itinOpen, itinLockText: PORTAL.sections.itinerary.lockText || 'Opens soon', postVisible: postVisible, opsLocked: !onTripOpen,
+      countNum: countNum, countLabel: countLabel, countSub: countSub, countAria: countAria,
+      todayDay: todayDay,
+      hasAnnouncements: anns.length > 0, announcements: anns, latestAnn: latest, annCount: anns.length, annMany: anns.length > 1,
+      annOpen: !!st.annOpen, annCls: st.annOpen ? 'ann-open' : '', annUnread: !!latest.id && st.seenAnn !== latest.id,
+      toggleAnn: () => { const open = !this.state.annOpen; if (open && latest.id) { try { window.localStorage.setItem(KEY_SEEN, latest.id); } catch (e) {} } this.setState({ annOpen: open, seenAnn: open ? latest.id : this.state.seenAnn }); },
+      reading: PORTAL.reading,
+      folders: folders, openFolder: openFolder, hasOpenFolder: !!af,
+      days: daysOut, selDay: selDay,
+      hasPrev: selIdx > 0, noPrev: selIdx === 0, hasNext: selIdx < days.length - 1, prevN: selIdx, nextN: selIdx + 2,
+      prevDay: () => this.setState({ sel: Math.max(0, selIdx - 1) }),
+      nextDay: () => this.setState({ sel: Math.min(days.length - 1, selIdx + 1) }),
+      sub: sub, subtabs: subtabs, planDay: planDay, planLabel: planLabel,
+      openPlanDay: () => this.go('itin', { sel: planDay.i }),
+      hotels: hotels, explore: PORTAL.explore.map((x) => Object.assign({}, x, { cityCls: 'c-' + x.cityKey })), exploreNotes: PORTAL.exploreNotes,
+      contacts: contacts, helpOptions: helpOptions, postItems: postItems,
+      helpOpen: !!st.helpOpen, searchOpen: !!st.searchOpen,
+      query: st.query || '', hasQuery: !!q, noQuery: !q, results: results, suggestions: suggestions,
+      resultCountText: results.length ? results.length + (results.length === 1 ? ' result' : ' results') : 'Nothing found. Try another word, or tap Help to ask your hosts.',
+      onQuery: (e) => this.setState({ query: e && e.target ? e.target.value : '' }),
+      showIntro: !!st.intro && this.props.showIntro !== false,
+      skipIntro: () => { clearTimeout(this._introTimer); this.setState({ intro: false }); },
+      goHome: () => this.go('home'),
+      goPre: () => this.go('pre'),
+      goItinerary: () => this.go('itin'),
+      goOnTrip: () => this.go('on'),
+      goPost: () => this.go('post'),
+      openGetReady: () => { this.go('pre', { folder: 'getReady' }); this.scrollToId('folder-content'); },
+      openToday: () => this.go('itin', { sel: todayDay.i }),
+      openHelp: () => this.setState({ helpOpen: true, searchOpen: false }),
+      closeHelp: () => this.setState({ helpOpen: false }),
+      openSearch: () => { this.setState({ searchOpen: true, helpOpen: false }); setTimeout(() => { try { const el = document.getElementById('cc-search'); if (el) el.focus(); } catch (e) {} }, 80); },
+      closeSearch: () => this.setState({ searchOpen: false }),
+      stop: (e) => { if (e && e.stopPropagation) e.stopPropagation(); }
+    };
+  }
+}
+
+window.__mount(Component, {"previewDate": "", "editorPreview": false, "showIntro": true});
+</script>
+</body>
+</html>
