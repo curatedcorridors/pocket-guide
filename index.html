@@ -127,7 +127,7 @@ font-family:var(--sans);font-size:17px;line-height:1.7;color:var(--ink);min-heig
 .folders{padding:4px 14px 0}
 .folder{display:block;position:relative;margin-top:-14px;text-decoration:none;color:var(--fi)}
 .folder:first-child{margin-top:0}
-.ftabrow{display:flex;align-items:flex-end;margin-left:var(--off)}
+.ftabrow{display:flex;align-items:flex-end;justify-content:flex-end;margin-right:14px}
 .ftabrow svg{width:14px;height:14px;flex:none;display:block;fill:var(--fc)}
 .ftab{min-height:32px;display:flex;align-items:center;gap:6px;padding:0 14px;background:var(--fc);color:var(--fi);border-radius:10px 10px 0 0;font-size:12px;letter-spacing:.18em;text-transform:uppercase}
 .fbody{position:relative;background:var(--fc);border-radius:6px;padding:12px 16px 26px;display:flex;flex-direction:column;gap:3px;box-shadow:0 -6px 14px rgba(58,31,25,.08)}
@@ -490,7 +490,7 @@ font-family:var(--sans);font-size:17px;line-height:1.7;color:var(--ink);min-heig
 </sc-if>
 <sc-if value="{{ f.isClosed }}" hint-placeholder-val="{{ false }}">
 <div class="folder {{ f.cls }}" aria-label="{{ f.label }}, {{ f.statusText }}">
-<span class="ftabrow"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M16 0 L16 16 L0 16 C8 16 12.5 10 16 0 Z"></path></svg><span class="ftab"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="1"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path></svg>Locked</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M0 0 L0 16 L16 16 C8 16 3.5 10 0 0 Z"></path></svg></span>
+<span class="ftabrow"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M16 0 L16 16 L0 16 C8 16 12.5 10 16 0 Z"></path></svg><span class="ftab"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="1"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path></svg>Coming Soon</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M0 0 L0 16 L16 16 C8 16 3.5 10 0 0 Z"></path></svg></span>
 <span class="fbody"><span class="fname">{{ f.label }}</span><span class="fdesc">{{ f.desc }}</span></span>
 </div>
 </sc-if>
@@ -514,11 +514,13 @@ font-family:var(--sans);font-size:17px;line-height:1.7;color:var(--ink);min-heig
 <sc-if value="{{ m.summary }}" hint-placeholder-val="{{ true }}"><p>{{ m.summary }}</p></sc-if>
 <sc-for list="{{ m.paras }}" as="p" hint-placeholder-count="0"><p>{{ p }}</p></sc-for>
 <sc-if value="{{ m.hasBullets }}" hint-placeholder-val="{{ false }}"><ul><sc-for list="{{ m.bullets }}" as="b" hint-placeholder-count="2"><li>{{ b }}</li></sc-for></ul></sc-if>
+<sc-if value="{{ m.after }}" hint-placeholder-val="{{ false }}"><p>{{ m.after }}</p></sc-if>
 <sc-if value="{{ m.note }}" hint-placeholder-val="{{ false }}"><p class="mod-note">{{ m.note }}</p></sc-if>
 <sc-for list="{{ m.links }}" as="l" hint-placeholder-count="0"><a class="ext" href="{{ l.url }}" target="_blank" rel="noopener">{{ l.label }}<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5h5v5M19 5l-8 8M18 14v5H5V6h5"></path></svg></a></sc-for>
 <sc-if value="{{ m.action.ready }}" hint-placeholder-val="{{ false }}"><a class="btn b-main" href="{{ m.action.url }}" target="_blank" rel="noopener">{{ m.action.label }}</a></sc-if>
 <sc-if value="{{ m.action.missing }}" hint-placeholder-val="{{ false }}"><span class="btn b-off" role="note">{{ m.action.label }} — link coming soon</span></sc-if>
 <sc-if value="{{ m.isSoon }}" hint-placeholder-val="{{ false }}"><span class="soon">Details coming soon</span></sc-if>
+<sc-if value="{{ m.soonBar }}" hint-placeholder-val="{{ false }}"><div class="soonbox">Coming soon</div></sc-if>
 </div>
 </details>
 </sc-if>
@@ -959,31 +961,32 @@ const PORTAL = {
      Get Ready uses steps: each module is one numbered step (when = small label above the title). */
   folders: [
     { id: 'getReady', label: 'Get Ready', cls: 'f1', status: 'published', extras: ['steps'],
-      desc: 'Before you fly: travel insurance, extensions, flights, your info form and e-Visa.',
-      intro: 'Below are the steps you can start working on now. Tap each box to learn more.',
-      /* heading = step name above the box; title = the box's own line. A coming-soon step shows a plain Coming soon box. */
+      desc: 'Insurance, flights, visas and travel preparations.',
+      intro: 'Five simple steps to prepare for India.',
+      /* heading = step name above the box; title = the box's own line; after = a closing line below the list.
+         soonBar shows a Coming soon strip. When the form link is ready, remove soonBar and add:
+         action: { label: 'Open the Traveller Info Form', link: 'readinessForm' } */
       modules: [
-        { id: 'gr-insurance', heading: 'Travel insurance', title: 'Cover that travels with you', status: 'published',
-          summary: 'Travel insurance is mandatory for this journey.',
-          bullets: ['Choose cover that includes medical care, emergency evacuation, trip interruption and baggage.', 'Save your insurer’s 24-hour assistance number on your phone.'] },
-        { id: 'gr-extensions', heading: 'Extensions', title: 'Arriving early or staying on?', status: 'published',
-          summary: 'An extra night before the journey (recommended, see Flights) or a few days after it? Decide before you book flights.',
-          bullets: ['Email Yasmin with the dates you have in mind, and we can arrange extra hotel nights and transfers.', 'Not extending? Go straight to the next step.'],
-          links: [{ label: 'Email Yasmin', url: 'mailto:yasmin.hussain@traveledge.com' }] },
-        { id: 'gr-flights', heading: 'Flights', title: 'Land a day early if you can', status: 'published',
-          summary: 'International flights aren’t included, so please book your own. Ask us if you’d like help.',
-          bullets: ['The journey begins in Delhi on 16 March. We recommend arriving at least a day earlier, to adjust to jet lag before the programme starts.', 'The journey ends after breakfast on 27 March.', 'Airport transfers on 16 and 27 March are included. If you arrive earlier, we can arrange yours.'] },
-        { id: 'gr-form', heading: 'Traveller Info Form', title: 'Your details, shared privately', status: 'coming-soon',
-          summary: 'One short, private form for your flight details, dietary needs, emergency contact and comfort preferences. Send it once your flights are booked.',
-          note: 'Your answers go only to your hosts and are never shown in this guide.',
-          action: { label: 'Open the Traveller Info Form', link: 'readinessForm' } },
-        { id: 'gr-visa', heading: 'e-Visa', title: 'Apply from mid-February', status: 'published',
-          summary: 'Most travellers need an e-Visa for India. Applications for the 30-day e-Tourist Visa open about a month before arrival, so from mid-February 2027.',
-          bullets: ['Apply on the official government website only.', 'Your passport needs at least six months’ validity from your arrival date, and two blank pages.', 'Print your e-Visa approval and carry it with your passport.'],
+        { id: 'gr-insurance', heading: 'Travel Insurance', title: 'Arrange your coverage', status: 'published',
+          summary: 'Travel insurance is mandatory.',
+          bullets: ['Include emergency medical care, evacuation and trip interruption.', 'Save your insurer’s 24-hour assistance number.'],
+          after: 'Need help with a quote? Contact Yasmin.' },
+        { id: 'gr-extensions', heading: 'Extensions', title: 'Arriving early or staying longer?', status: 'published',
+          summary: 'Finalise your extensions before booking flights. We can arrange additional hotel nights, transfers and personalised experiences.',
+          links: [{ label: 'Discuss your plans', url: 'mailto:yasmin.hussain@traveledge.com' }] },
+        { id: 'gr-flights', heading: 'Flights', title: 'We recommend arriving a day early.', status: 'published',
+          bullets: ['Journey begins: 16 March, New Delhi.', 'Journey ends: 27 March, after breakfast.', 'Airport transfers on these dates are included.'],
+          after: 'International flights are booked separately. We can assist with flights and early-arrival transfers.' },
+        { id: 'gr-form', heading: 'Traveller Info Form', title: 'Help us prepare for your arrival.', status: 'published',
+          summary: 'Complete this form once your flights, insurance and extensions are finalised.',
+          soonBar: true },
+        { id: 'gr-visa', heading: 'e-Visa', title: 'Plan to apply in February.', status: 'published',
+          bullets: ['Check your eligibility and passport validity.', 'Apply through the official government website.', 'Print your approved e-Visa before departure.'],
+          after: 'We’ll share application guidance closer to February.',
           links: [{ label: 'Official India e-Visa website', url: 'https://indianvisaonline.gov.in/evisa/' }] }
       ] },
     { id: 'packSmart', label: 'Pack Smart', cls: 'f2', status: 'published', extras: [],
-      desc: 'What to wear, shoes, your day bag, Holi and travel essentials.',
+      desc: 'What to wear, what to pack and what to carry.',
       intro: 'Late March brings warm, sunny afternoons and pleasant mornings. Pack light: laundry services are available at all hotels, at a cost.',
       footNote: 'Forgotten something? Most everyday essentials, from toiletries to light cotton clothing, are easy to find in India, so there’s no need to over-pack.',
       modules: [
@@ -999,8 +1002,8 @@ const PORTAL = {
         { id: 'ps-essentials', title: 'Documents & essentials', status: 'published',
           bullets: ['Passport, printed e-Visa and insurance details, with copies kept separately.', 'Prescription medicines in their original packaging, in your carry-on.', 'A universal travel adapter, plus a power bank in your carry-on.'] }
       ] },
-    { id: 'discover', label: 'Discover India', cls: 'f3', status: 'coming-soon', extras: ['reading'],
-      desc: 'Culture, customs and etiquette, plus books and films to enjoy before you go.',
+    { id: 'discover', label: 'Cultural Companion', cls: 'f3', status: 'coming-soon', extras: ['reading'],
+      desc: 'Culture, customs and inspiration before you go.',
       intro: 'A short cultural orientation: the places we’ll visit, how everyday life works, and what to read and watch before you go.',
       modules: [
         { id: 'di-intro', title: 'The Corridor in context', status: 'published',
@@ -1011,7 +1014,7 @@ const PORTAL = {
           paras: ['Holi marks the end of winter and the arrival of spring with colour, music, sweets and play.', 'On 22 March 2027 we celebrate privately at Khas Bagh in Jaipur.'] }
       ] },
     { id: 'tips', label: 'Travel Tips', cls: 'f4', status: 'coming-soon', extras: [],
-      desc: 'Money, tipping, food and water, health and staying connected.',
+      desc: 'Money, food, wellbeing and staying connected.',
       intro: 'Practical know-how for money, meals and staying well on the road.',
       modules: [
         { id: 'tt-money', title: 'Money & payments', status: 'published',
@@ -1026,7 +1029,7 @@ const PORTAL = {
           bullets: ['WhatsApp is our main group channel during the journey.', 'An international roaming plan or travel eSIM keeps maps and messages working on the move. Hotels have Wi-Fi.'] }
       ] },
     { id: 'arrival', label: 'Arrival', cls: 'f5', status: 'coming-soon', extras: [],
-      desc: 'Landing in Delhi and your first hour in India, step by step.',
+      desc: 'Your first hour in India, step by step.',
       intro: 'Landing after a long flight should feel reassuring and clear. Here is how your arrival in New Delhi works.',
       modules: [
         { id: 'ar-card', title: 'Electronic arrival card', status: 'coming-soon',
@@ -1041,7 +1044,7 @@ const PORTAL = {
       ] }
   ],
 
-  /* Books & films, shown in Discover India */
+  /* Books & films, shown in Cultural Companion */
   reading: [
     { type: 'Book', title: 'City of Djinns', creator: 'William Dalrymple', note: 'A year in Delhi, through its history, monuments and people.' },
     { type: 'Book', title: 'The Last Mughal', creator: 'William Dalrymple', note: 'The final days of the Mughal court in 1857 Delhi.' },
@@ -1339,10 +1342,10 @@ class Component extends DCLogic {
     const activeId = openIds.indexOf(st.folder) >= 0 ? st.folder : (openIds[0] || null);
     const folders = vf.map((f, i) => {
       const isOpen = RS(f) === 'published';
-      const statusText = isOpen ? 'Open' : 'Locked';
+      const statusText = isOpen ? 'Open' : 'Coming Soon';
       return Object.assign({}, f, {
         isOpen: isOpen, isClosed: !isOpen, statusText: statusText,
-        goText: f.id === activeId ? 'Shown below' : 'Open folder',
+        goText: f.id === activeId ? 'Shown below' : 'Explore Guide',
         cls: f.cls + (f.id === activeId ? ' is-active' : '') + (i === vf.length - 1 ? ' folder-last' : ''),
         open: () => { this.setState({ folder: f.id }); this.scrollToId('folder-content'); }
       });
@@ -1351,7 +1354,7 @@ class Component extends DCLogic {
     const shapeModule = (m) => Object.assign({}, m, {
       isSoon: m.status === 'coming-soon', cls: m.status === 'coming-soon' ? 'mod-soon' : '',
       summary: m.summary || '', paras: m.paras || [], bullets: m.bullets || [], hasBullets: !!(m.bullets && m.bullets.length),
-      note: m.note || '', links: m.links || [],
+      note: m.note || '', links: m.links || [], after: m.after || '', soonBar: !!m.soonBar,
       action: m.action ? linkObj(m.action.link, m.action.label) : { ready: false, missing: false, url: '', label: '' }
     });
     const openFolder = af ? Object.assign({}, af, {
