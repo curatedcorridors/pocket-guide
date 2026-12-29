@@ -158,7 +158,7 @@ font-family:var(--sans);font-size:17px;line-height:1.7;color:var(--ink);min-heig
 .sheet{margin:34px 18px 0}
 .sheet-head{text-align:center;padding-bottom:18px;border-bottom:1px solid var(--line)}
 .sheet-head h2{font-size:40px;font-style:italic;margin-top:8px}
-.pg .sheet-intro{margin:14px auto 0;color:var(--muted);max-width:34ch;line-height:1.65}
+.pg .sheet-intro{margin:14px auto 0;color:var(--muted);max-width:34ch;line-height:1.65;white-space:pre-line}
 .jump{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:16px 0 4px}
 .jump a{min-height:44px;display:inline-flex;align-items:center;padding:0 14px;border:1px solid var(--line);font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--cocoa2);background:var(--card)}
 .block{padding:26px 0;border-top:1px solid var(--line)}
@@ -955,7 +955,7 @@ const PORTAL = {
   ],
 
   links: {
-    readinessForm: null,
+    readinessForm: 'https://qualtricsxm5dnfp884f.qualtrics.com/jfe/form/SV_7NHyoxThe3M7TqC',
     specialRequestsForm: null,
     feedbackForm: null,
     photoAlbum: null,
@@ -971,10 +971,9 @@ const PORTAL = {
   folders: [
     { id: 'getReady', label: 'Get Ready', cls: 'f1', status: 'published', extras: ['steps'],
       desc: 'Insurance, flights, visas and travel preparations.',
-      intro: 'Five simple steps to prepare for India.',
+      intro: 'Five simple steps to prepare for India.\nClick on each box to learn more.',
       /* heading = step name above the box; title = the box's own line; after = a closing line below the list.
-         soonBar shows a Coming soon strip. When the form link is ready, remove soonBar and add:
-         action: { label: 'Open the Traveller Info Form', link: 'readinessForm' } */
+         soonBar shows a Coming soon strip; action shows a button linked to one of the links below. */
       modules: [
         { id: 'gr-insurance', heading: 'Travel Insurance', title: 'Arrange your coverage', status: 'published',
           summary: 'Travel insurance is mandatory.',
@@ -983,13 +982,13 @@ const PORTAL = {
         { id: 'gr-extensions', heading: 'Extensions', title: 'Arriving early or staying longer?', status: 'published',
           summary: 'Finalise your extensions before booking flights. We can arrange additional hotel nights, transfers and personalised experiences.',
           links: [{ label: 'Discuss your plans', url: 'mailto:yasmin.hussain@traveledge.com' }] },
-        { id: 'gr-flights', heading: 'Flights', title: 'We recommend arriving a day early.', status: 'published',
+        { id: 'gr-flights', heading: 'Flights', title: 'We recommend arriving a day early', status: 'published',
           bullets: ['Journey begins: 16 March, New Delhi.', 'Journey ends: 27 March, after breakfast.', 'Airport transfers on these dates are included.'],
           after: 'International flights are booked separately. We can assist with flights and early-arrival transfers.' },
-        { id: 'gr-form', heading: 'Traveller Info Form', title: 'Help us prepare for your arrival.', status: 'published',
+        { id: 'gr-form', heading: 'Traveller Info Form', title: 'Help us prepare for your arrival', status: 'published',
           summary: 'Complete this form once your flights, insurance and extensions are finalised.',
-          soonBar: true },
-        { id: 'gr-visa', heading: 'e-Visa', title: 'Plan to apply in February.', status: 'published',
+          action: { label: 'Fill the form', link: 'readinessForm' } },
+        { id: 'gr-visa', heading: 'e-Visa', title: 'Plan to apply in February', status: 'published',
           bullets: ['Check your eligibility and passport validity.', 'Apply through the official government website.', 'Print your approved e-Visa before departure.'],
           after: 'We’ll share application guidance closer to February.',
           links: [{ label: 'Official India e-Visa website', url: 'https://indianvisaonline.gov.in/evisa/' }] }
